@@ -1,3 +1,16 @@
+On this page:
+* [Related info](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#related-info)
+* [Finding Translations](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#finding-translations)
+   * [On resources](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#on-)resource
+   * [List of resources in languages](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#list-of-resources-in-language)
+* [Disclaimer](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#disclaimer)
+* [Wrapper vs. just contents](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#wrapper-versus-just-page-content-translated)
+* [Lang neg & cookies](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#language-negotiation-and-cookies)
+* [Edits to English version](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#edits-to-english-version)
+* [GitHub, Markdown, HTML](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#using-github-markdown-html)
+
+<hr/>
+
 ## Related info
 * **Read this!: [Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**
 * [Restarting W3C Volunteer Translation Tracking](https://lists.w3.org/Archives/Public/w3c-translators/2018JulSep/0048.html). It is for /TR/ documents (not most WAI pages) for the first phase. We will coordinate to maximize efficiencies now and for possible future integration. It proposes:
