@@ -29,7 +29,7 @@ Location options:
 
 Proposal: [pending]
 
-### List of resources language
+### List of resources in language
 
 Users can get a list of WAI resources available in a specific language.
 
