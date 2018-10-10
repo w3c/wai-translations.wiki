@@ -1,10 +1,9 @@
 ## Related info
-* **Read this!: [https://www.w3.org/International/questions/qa-site-conneg Guiding users to translated pages]**
-* [https://lists.w3.org/Archives/Public/w3c-translators/2018JulSep/0048.html Restarting W3C Volunteer Translation Tracking] proposes:
-* based in github
-* minimal quality reviews
-* W3C automatically publish it
-It is for /TR/ documents (not most WAI pages) for the first phase. We will coordinate to maximize efficiencies now and for possible future integration. 
+* **Read this!: [Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**
+* [https://lists.w3.org/Archives/Public/w3c-translators/2018JulSep/0048.html Restarting W3C Volunteer Translation Tracking]. It is for /TR/ documents (not most WAI pages) for the first phase. We will coordinate to maximize efficiencies now and for possible future integration. It proposes:
+   * based in github
+   * minimal quality reviews
+   * W3C automatically publish it
 * [https://www.w3.org/International/2004/06/translation.en.html i18n Translation instructions]
 	* [https://www.w3.org/International/2004/06/translation-checklist Translator's checklist]
 * [https://www.w3.org/Style/CSS/translating.en.html CSS Translations] = instructions to translators
@@ -12,21 +11,28 @@ It is for /TR/ documents (not most WAI pages) for the first phase. We will coord
 * [https://www.w3.org/2005/02/TranslationPolicy Policy for Authorized W3C Translations]
 
 ## Finding Translations
+
 ### On resource
+
 When on a resources, it is very clear to users that there are translation available (and not hard to get them).
+
 Examples (not sayin' good or bad): 
 * [https://www.w3.org/International/articlelist.en.php?changelang=en W3C i18n pages] has the languages listed in a paragraph with no punctuation between them – on the right visually; after nav and before h1 in code. With world map image.
 * [https://www.w3.org/Style/CSS/#translations W3C CSS pages] has [https://www.w3.org/Style/CSS/Overview.de.html#language flags image at the top] that links to list at the bottom
 * Previous WAI site had an image of multiple language characters < https://www.w3.org/WAI/images/translations-med-1>.
+
 Note: Consider putting English first in list of languages since it is the definitive version (or not if it is linked in the disclaimer?).
 
 Location options:
 * in breadcrumb area
 * float right top-aligned with h1
+
 Proposal: [pending]
 
 ### List of resources language
+
 Users can get a list of WAI resources available in a specific language.
+
 Options:
 * List only the resources that are translated.
 * List all resources -- example: I18N provides a full list of resources in a language with resources that haven't been translated yet in English – e.g., [https://www.w3.org/International/articlelist.ar.php?changelang=ar list with Getting Started pages translated, others not].
@@ -35,41 +41,47 @@ How will users find these?
 * On home page, in "Get Resources for…" section, add at bottom [multiple flags image] "Translations". ("Different languages" follows better after "Get Resources for"; however, probably better to use more common "Translations".)
 * Add "Translations" to footer.
 * ?? other to make them easier to find??
+
 Proposal: [pending]
 
 ## Disclaimer
+
 Proposed:
 * Location: under h1 before summary
 * Wording: @@
+
 Examples (not sayin' good or bad):
 * "This is a translation. It is possible that it contains errors or is outdated compared to the English version." (W3C CSS)
 * "This document is a volunteer translation. In case of deviations or errors, the current English original should be accepted as authoritative. The W3C owns the copyright on the original as described below." ([https://www.w3.org/International/getting-started/index W3C i18n])
 * "Dear reader of this document - please note that this page is the translation of a W3C text. The original text is protected by copyright, please note the notes in the original document. The rights to the translation itself lie solely with the translator. … No guarantee can be given for any errors in the translation, the only relevant and legitimate document is the English W3C original. (may be an old version) (W3C CSS)
 * "This is an Authorized Translation of a W3C document. The publication of this translation followed the steps described in the Policy for W3C Authorized Translations. In case of disputes, the authoritative version of the specification is the original, English document." [https://www.w3.org/2005/02/TranslationPolicy#Disclamier W3C Authorized Translations]
+
 Note: Link "English" to the English version.
 
 ## Wrapper versus just page content translated
+
 Considerations:
 * We probably don't want to **require** the navigation to be translated along with the main content.
 * If most of the site is not in the language, then it may be more annoying than helpful to have the navigation in that language.
 * Do we want to focus translators on substantive resources rather than the overview pages? If so, that lends to not translating the navigation.
-Language negotiation and cookies
-* Background: [https://www.w3.org/International/questions/qa-when-lang-neg.en When to use language negotiation]
 
+## Language negotiation and cookies
+* Background: [https://www.w3.org/International/questions/qa-when-lang-neg.en When to use language negotiation]
 * Example: W3C i18n pages
 
 ## Edits to English version
+
 Need: Translators need easy way to get notification that there are changes, and see the specific changes, so they can update their translation.
 * Proposal: Translator get e-mail when the resource is updated. (How hard will this be? Could tell them to add GitHub watch list for the page – maybe that's enough?)
 * Proposal: Changes to English version are in changelog &/or diff. (Discuss details and options.)
+
 Need: Users (and translations managers) should be able to see if the translation is up-to-date with the English version.
 * Proposal: Translation has date of translation and automated last updated date of English version. (Give Eric something to figure out. ;-)
 
 ## Using GitHub, Markdown, HTML
+
 Some potentially good translators may not be comfortable with GitHub, Markdown, &/or HTML. We don't want that to be a limiting factor.
+
 Ideas:
 * For those who want to try/learn -- Provide instructions. Hopefully there are existing ones to point to and we don't need to make our own.
 * For those who don't want to mess with it – Will we offer that they can submit the translation in another format (e.g., word processing) and we put it in format on GitHub? Do we have sufficient resources to do it short-term and long-term? It is likely people from EOWG, IG, and other would step up to help with this.
-
-
-
