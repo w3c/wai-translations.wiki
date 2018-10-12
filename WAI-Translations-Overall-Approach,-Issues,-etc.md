@@ -1,28 +1,29 @@
 ## Straw Proposal
 
+> This is a volunteer translation. It may not directly reflect the intentions of the [current English version](@@).
+> This translation last updated: [dd-month-yyyy]. English version last updated: [dd-month-yyyy].
+> **Translator:** [Name], [Organization]. Contributors: [Name] Reviewers: [Name]. WAI thanks you for your translations work!
+
 <hr/>
 
-Details on this page:
+_Details on this page:_
 * [Related info](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#related-info)
 * [Finding Translations](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#finding-translations)
    * [On resources](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#on-resource)
    * [List of resources in languages](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#list-of-resources-in-language)
-* [Translations info / Disclaimer]
+* [Translations info / Disclaimer](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#translations-info--disclaimer)
 * [Wrapper vs. just contents](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#wrapper-versus-just-page-content-translated)
 * [Lang neg & cookies](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#language-negotiation-and-cookies)
 * [Edits to English version](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#edits-to-english-version)
 * [GitHub, Markdown, HTML](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#using-github-markdown-html)
-* Comment on translation vs. content
+* [Comment on translation vs. content](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#translations-info--disclaimer)
 * [Motivation, Recognition](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#motivation-recognition)
 
 <hr/>
 
 ## Related info
 * **Read this!: [Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**
-* [Restarting W3C Volunteer Translation Tracking](https://lists.w3.org/Archives/Public/w3c-translators/2018JulSep/0048.html). It is for /TR/ documents (not most WAI pages) for the first phase. We will coordinate to maximize efficiencies now and for possible future integration. It proposes:
-   * based in github
-   * minimal quality reviews
-   * W3C automatically publish it
+* [Restarting W3C Volunteer Translation Tracking](https://lists.w3.org/Archives/Public/w3c-translators/2018JulSep/0048.html). It is for /TR/ documents (not most WAI pages) for the first phase. We will coordinate to maximize efficiencies now and for possible future integration. It proposes:  based in github, minimal quality reviews, W3C automatically publish it.
 * [i18n Translation instructions](https://www.w3.org/International/2004/06/translation.en.html)
 	* [Translator's checklist](https://www.w3.org/International/2004/06/translation-checklist)
 * [CSS Translations](https://www.w3.org/Style/CSS/translating.en.html) = instructions to translators
@@ -44,26 +45,32 @@ Note: Consider putting English first in list of languages since it is the defini
 
 **Location options:**
 * in breadcrumb area _<-- proposed_
-   * right aligned – pro: prettier; con: less discoverable, esp with screen magnification
-   * at end of breadcrumb – pro: easier to see; con: not as pretty
+   * right aligned
+      * pro: prettier
+      * con: less discoverable, esp with screen magnification
+   * at end of breadcrumb
+      * pro: easier to see
+      * con: not as pretty
 * float right top-aligned with h1
 
 **List vs. Select:**
+
 Select: _<-- proposed_
-* + takes up less space
-* - can't see all languages until interact with control
+* pro: takes up less space
+* con: can't see all languages until interact with control
+
 List:
-* + can see all languages without needing to select anything
-* - takes up more space – [example list](https://www.w3.org/International/getting-started/language)
+* pro: can see all languages without needing to select anything
+* con: takes up more space – [example list](https://www.w3.org/International/getting-started/language)
 
 **Select options:**
 * button expands list: [button mockup](https://wai-lang-switch-preview.netlify.com/people-use-web/) _<-- proposed_
-   *+ can see all languages when expanded
-   * + better interaction for usability & accessibility
-   * + can leave expanded (? Can that be site-wide? :-)
+   * pro: can see all languages when expanded
+   * pro: better interaction for usability & accessibility
+   * pro: can leave expanded (? Can that be site-wide? :-)
 * _[ruled out]_ drop-down box
-   * - more complex interaction for usability & accessibility
-   * - may not see all languages without scrolling list
+   * con: more complex interaction for usability & accessibility
+   * con: may not see all languages without scrolling list
 
 **Wording options:**
 * "Translations"
@@ -71,7 +78,9 @@ List:
 
 **Image options:**
 * character icons (e.g., in [mockup](https://wai-lang-switch-preview.netlify.com/people-use-web/))
-* world map (i18n uses) [example map](https://www.w3.org/International/getting-started/language) – pro: recognizable; con: takes up more space
+* world map (i18n uses) [example map](https://www.w3.org/International/getting-started/language)
+   * pro: recognizable
+   * con: takes up more space
 * series of characters (old WAI site used)
 * flag cluster (css uses)
 
@@ -96,11 +105,7 @@ Proposal: [pending]
 * under h1 before summary _<-- proposed_
 * _[ruled out]_ in the footer. Con: not visible enough. Want both the fact that it not definitive *and* translator credit at the top.
 
-**Wording:**
-Proposed:
-This is a volunteer translation. It may not directly reflect the intentions of the [current English version](@@).
-This translation last updated: [dd-month-yyyy]. English version last updated: [dd-month-yyyy].
-**Translator:** [Name], [Organization]. Contributors: [Name] Reviewers: [Name]. WAI thanks you for your translations work!
+[Wording proposal at top]( https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#straw-proposal)
 
 Wording examples (not sayin' good or bad):
 * "This is a translation. It is possible that it contains errors or is outdated compared to the English version." (W3C CSS)
