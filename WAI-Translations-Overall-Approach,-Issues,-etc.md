@@ -36,7 +36,7 @@ _(Later Shawn will create separate GitHub issues for things we want to discuss i
 <hr/>
 
 ## Read This
-** [Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**
+**[Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**
 
 ## Finding Translations
 
@@ -101,20 +101,20 @@ Note: Consider putting English first in list of languages since it is the defini
 
 ### List of resources in language
 
-Users can get a list of WAI resources available in a specific language.
-
-Options:
-* List only the resources that are translated.
-* List all resources -- example: I18N provides a full list of resources in a language with resources that haven't been translated yet in English – e.g., [list with Getting Started pages translated, others not](https://www.w3.org/International/articlelist.ar.php?changelang=ar).
-
-How will users find these?
+Goal: Users can get a list of WAI resources available in a specific language.
 
 Proposed:
 * On home page, in "Get Resources for…" section, add at bottom [world map image] "Translations". ("Different languages" follows better after "Get Resources for"; however, probably better to use more common "Translations".) Probably include the translations image that we settle on.
-* Add "Translations" to site footer.
+* Add "Translations" to site footer, probably with image, too.
 
 Any other to make them easier to find:
 * …
+
+List only translations or all pages?:
+* List only the resources that are translated.
+   * Con:…Pro:…
+* List all resources -- example: I18N provides a full list of resources in a language with resources that haven't been translated yet in English – e.g., [list with Getting Started pages translated, others not](https://www.w3.org/International/articlelist.ar.php?changelang=ar).
+   * Con:…Pro:…
 
 ## Translation info / Disclaimer
 
