@@ -17,7 +17,7 @@ When selected, displays languages &mdash; no separating character, underlined, w
 
 <hr/>
 
-##Details on this page:
+## Details on this page:
 _(Later Shawn will create separate GitHub issues for things we want to discuss in that way. For now, feel free to add info to this page.)_
 * [Read this](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#read-this)
 * [Finding Translations](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#finding-translations)
