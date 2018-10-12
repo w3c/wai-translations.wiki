@@ -1,11 +1,11 @@
 ## Straw Proposal for UI
 
-On pages with translations:
-* in breadcrumb area, right-aligned:
+**On pages with translations**, in breadcrumb area, right-aligned:
 > {image} Translations [+]
+
 When selected, displays languages.
 
-On translated page, under h1:
+**On translated page**, under h1:
 
 > This is a volunteer translation. It may not directly reflect the intentions of the [current English version](@@).
 
@@ -15,17 +15,17 @@ On translated page, under h1:
 
 <hr/>
 
-_Details on this page:_
+##_Details on this page:_##
 * [Related info](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#related-info)
 * [Finding Translations](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#finding-translations)
    * [On resources](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#on-resource)
    * [List of resources in languages](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#list-of-resources-in-language)
-* [Translations info / Disclaimer](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#translations-info--disclaimer)
+* [Translation info / Disclaimer](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#translation-info--disclaimer)
 * [Wrapper vs. just contents](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#wrapper-versus-just-page-content-translated)
 * [Lang neg & cookies](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#language-negotiation-and-cookies)
 * [Edits to English version](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#edits-to-english-version)
 * [GitHub, Markdown, HTML](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#using-github-markdown-html)
-* [Comment on translation vs. content](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#translations-info--disclaimer)
+* [Comments on translation vs. content](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#comment-on-translation-vs-content)
 * [Motivation, Recognition](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#motivation-recognition)
 
 <hr/>
@@ -106,7 +106,7 @@ How will users find these?
 * Add "Translations" to footer.
 * ?? other to make them easier to find??
 
-## Translations info / Disclaimer
+## Translation info / Disclaimer
 
 **Location:**
 * under h1 before summary _<-- proposed_
@@ -153,14 +153,18 @@ Ideas:
 * For those who want to try/learn -- Provide instructions. Hopefully there are existing ones to point to and we don't need to make our own.
 * For those who don't want to mess with it – Will we offer that they can submit the translation in another format (e.g., word processing) and we put it in format on GitHub? Do we have sufficient resources to do it short-term and long-term? It is likely people from EOWG, IG, and other would step up to help with this.
 
-## Comment on translation vs. content
+## Comments on translation vs. content
 
 Goal: Comments on the translation itself are separate from the content.
 
-Proposed:
-* Add a box like "Help improve this page" – right above it.
-> Suggestions for translation wording
+Comment instructions options:
+* Commenting info near the bottom, right before ["Help improve this page" box](https://www.w3.org/WAI/people-use-web/#helpimprove). _<-- proposed_<br/>Maybe similar box?
+> **Suggestions for translation wording**
+
 > Use these links for comments on the translation wording itself. If you have comments on the content, please use the links under "Help improve this page".
+
+* _[ruled out]_ Commenting info near the top with the Translation info / Disclaimer
+   * Con: too cluttering at the top. Too distracting. Hopefully won't be needed much!
 
 Proposed: Create new list public-wai-translations@w3.org 
 
@@ -174,7 +178,9 @@ Proposed:
 * Include translator's name at top of translation.
 * Use [i18n policy for linking]( https://www.w3.org/International/2004/06/translation.en.html#linkingrules)
 
-Consider: Also in list of resources in a language, include the translators name. 
+Consider: Also in list of resources in a language, include the translators name.
+
+Open issue: What about date(s) in the footer?
 
 (Some perspectives in [Restarting W3C Volunteer Translation Tracking](https://lists.w3.org/Archives/Public/w3c-translators/2018OctDec/0011.html) e-mail thread.)
 
