@@ -1,16 +1,17 @@
 On this page:
-* [Related info](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#related-info)
-* [Finding Translations](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#finding-translations)
-   * [On resources](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#on-resource)
-   * [List of resources in languages](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#list-of-resources-in-language)
-* [Disclaimer](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#disclaimer)
-* [Wrapper vs. just contents](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#wrapper-versus-just-page-content-translated)
-* [Lang neg & cookies](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#language-negotiation-and-cookies)
-* [Edits to English version](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#edits-to-english-version)
-* [GitHub, Markdown, HTML](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc.#using-github-markdown-html)
+* [Related info](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#related-info)
+* [Finding Translations](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#finding-translations)
+   * [On resources](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#on-resource)
+   * [List of resources in languages](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#list-of-resources-in-language)
+* [Disclaimer](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#disclaimer)
+* [Wrapper vs. just contents](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#wrapper-versus-just-page-content-translated)
+* [Lang neg & cookies](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#language-negotiation-and-cookies)
+* [Edits to English version](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#edits-to-english-version)
+* [GitHub, Markdown, HTML](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#using-github-markdown-html)
 * [Motivation, Recognition](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#motivation-recognition)
 
 <hr/>
+
 
 ## Related info
 * **Read this!: [Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**
