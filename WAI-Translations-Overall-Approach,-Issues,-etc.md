@@ -1,4 +1,4 @@
-## Straw Proposal for UI
+## UI Straw Proposal
 
 **[UI mock-up](https://wai-lang-switch-preview.netlify.com/people-use-web/fr/)** pending tweaks to match below
 
