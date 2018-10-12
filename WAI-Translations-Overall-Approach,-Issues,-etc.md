@@ -1,6 +1,6 @@
 ## Straw Proposal for UI
 
-**[UI mock-up](https://wai-lang-switch-preview.netlify.com/people-use-web/fr/)** tweaks to match below pending
+**[UI mock-up](https://wai-lang-switch-preview.netlify.com/people-use-web/fr/)** pending tweaks to match below
 
 **On pages with translations**, in breadcrumb area, right-aligned:
 > {image} Translations [+]
@@ -17,7 +17,7 @@ When selected, displays languages &mdash; no separating character, underlined, w
 
 <hr/>
 
-##_Details on this page:_
+##Details on this page:
 _(Later Shawn will create separate GitHub issues for things we want to discuss in that way. For now, feel free to add info to this page.)_
 * [Read this](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#read-this)
 * [Finding Translations](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#finding-translations)
@@ -35,21 +35,14 @@ _(Later Shawn will create separate GitHub issues for things we want to discuss i
 
 <hr/>
 
-## Related This
-**Read this!: [Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**
+## Read This
+** [Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**
 
 ## Finding Translations
 
 ### On resource
 
 Goal: When on a resources, it is very clear to users that there are translation available (and not hard to get a translation).
-
-Examples (not sayin' good or bad): 
-* [W3C i18n pages](https://www.w3.org/International/articlelist.en.php?changelang=en) has the languages listed in a paragraph with no punctuation between them – on the right visually; after nav and before h1 in code. With world map image.
-* [W3C CSS pages](https://www.w3.org/Style/CSS/#translations) has [flags image at the top](https://www.w3.org/Style/CSS/Overview.de.html#language) that links to list at the bottom
-* Previous WAI site had an image of multiple language characters <https://www.w3.org/WAI/images/translations-med-1>.
-
-Note: Consider putting English first in list of languages since it is the definitive version (or not if it is linked in the disclaimer?). Or, would that make it less easy to find since rest of list is ABC order? Maybe both ABC & first?
 
 **Location options:**
 * in breadcrumb area _<-- proposed_
@@ -98,6 +91,13 @@ List:
 * pipe (|)
 * slash (/)
 * comma
+
+Examples (not sayin' good or bad): 
+* [W3C i18n pages](https://www.w3.org/International/articlelist.en.php?changelang=en) has the languages listed in a paragraph with no punctuation between them – on the right visually; after nav and before h1 in code. With world map image.
+* [W3C CSS pages](https://www.w3.org/Style/CSS/#translations) has [flags image at the top](https://www.w3.org/Style/CSS/Overview.de.html#language) that links to list at the bottom
+* Previous WAI site had an image of multiple language characters <https://www.w3.org/WAI/images/translations-med-1>.
+
+Note: Consider putting English first in list of languages since it is the definitive version (or not if it is linked in the disclaimer?). Or, would that make it less easy to find since rest of list is ABC order? Maybe both ABC & first?
 
 ### List of resources in language
 
