@@ -1,3 +1,5 @@
+_(Later Shawn will create separate GitHub issues for things we want to discuss in that way. For now, feel free to add info to this page.)_
+
 ## UI Straw Proposal
 
 **[UI mock-up](https://wai-lang-switch-preview.netlify.com/people-use-web/fr/)** pending tweaks to match below
@@ -18,7 +20,6 @@ When selected, displays languages &mdash; no separating character, underlined, w
 <hr/>
 
 ## Details on this page:
-_(Later Shawn will create separate GitHub issues for things we want to discuss in that way. For now, feel free to add info to this page.)_
 * [Read this](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#read-this)
 * [Finding Translations](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#finding-translations)
    * [On resources](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#on-resource)
@@ -28,7 +29,7 @@ _(Later Shawn will create separate GitHub issues for things we want to discuss i
 * [Lang neg & cookies](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#language-negotiation-and-cookies)
 * [Edits to English version](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#edits-to-english-version)
 * [GitHub, Markdown, HTML](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#using-github-markdown-html)
-* [Comments on translation vs. content](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#comment-on-translation-vs-content)
+* [Comments on translation vs. content]( https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#comments-on-translation-vs-content)
 * [Motivation, Recognition](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#motivation-recognition)
 * [Misc](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#misc)
 * [Related info](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#related-info)
@@ -220,7 +221,8 @@ Proposed:
 
 ## Related info
 * **Read this!: [Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**
-* [Restarting W3C Volunteer Translation Tracking](https://lists.w3.org/Archives/Public/w3c-translators/2018JulSep/0048.html). It proposes:  based in github, minimal quality reviews, W3C automatically publish it. It is for /TR/ documents (not most WAI pages) for the first phase. We will coordinate to maximize efficiencies now and for possible future integration. * [i18n Translation instructions](https://www.w3.org/International/2004/06/translation.en.html)
+* [Restarting W3C Volunteer Translation Tracking](https://lists.w3.org/Archives/Public/w3c-translators/2018JulSep/0048.html). It proposes:  based in github, minimal quality reviews, W3C automatically publish it. It is for /TR/ documents (not most WAI pages) for the first phase. We will coordinate to maximize efficiencies now and for possible future integration.
+* [i18n Translation instructions](https://www.w3.org/International/2004/06/translation.en.html)
 	* [Translator's checklist](https://www.w3.org/International/2004/06/translation-checklist)
 * [CSS Translations](https://www.w3.org/Style/CSS/translating.en.html) = instructions to translators
 * [WCAG 2 Translations](https://www.w3.org/WAI/standards-guidelines/wcag/translations/)
