@@ -3,7 +3,7 @@
 **On pages with translations**, in breadcrumb area, right-aligned:
 > {image} Translations [+]
 
-When selected, displays languages.
+When selected, displays languages &mdash; no separating character, underlined, with current language bold.
 
 **On translated page**, under h1:
 
@@ -27,6 +27,7 @@ When selected, displays languages.
 * [GitHub, Markdown, HTML](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#using-github-markdown-html)
 * [Comments on translation vs. content](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#comment-on-translation-vs-content)
 * [Motivation, Recognition](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#motivation-recognition)
+* [Misc](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#misc)
 
 <hr/>
 
@@ -93,6 +94,13 @@ List:
 * series of characters (old WAI site used)
 * flag cluster (css uses)
 
+**Language list separation options** (if not in drop-down):
+* no punctuation – [i18n example](https://www.w3.org/International/getting-started/language)
+   * indeed maybe non needed since the words and characters are fairly distinct
+* pipe (|)
+* slash (/)
+* comma
+
 ### List of resources in language
 
 Users can get a list of WAI resources available in a specific language.
@@ -102,9 +110,12 @@ Options:
 * List all resources -- example: I18N provides a full list of resources in a language with resources that haven't been translated yet in English – e.g., [list with Getting Started pages translated, others not](https://www.w3.org/International/articlelist.ar.php?changelang=ar).
 
 How will users find these?
-* On home page, in "Get Resources for…" section, add at bottom [world map image] "Translations". ("Different languages" follows better after "Get Resources for"; however, probably better to use more common "Translations".)
-* Add "Translations" to footer.
-* ?? other to make them easier to find??
+Proposal:
+* On home page, in "Get Resources for…" section, add at bottom [world map image] "Translations". ("Different languages" follows better after "Get Resources for"; however, probably better to use more common "Translations".) Probably include the translations image that we settle on.
+* Add "Translations" to site footer.
+
+Any other to make them easier to find:
+* …
 
 ## Translation info / Disclaimer
 
@@ -128,6 +139,9 @@ Considerations:
 * We probably don't want to **require** the navigation to be translated along with the main content.
 * If most of the site is not in the language, then it may be more annoying than helpful to have the navigation in that language.
 * Do we want to focus translators on substantive resources rather than the overview pages? If so, that lends to not translating the navigation.
+
+Proposed:
+* Do not translate footer – either page footer or site footer. Leave the date as is in the footer. (The date of translation and last updated date of English version is on the translations info box under the h1.)
 
 ## Language negotiation and cookies
 * Background: [When to use language negotiation](https://www.w3.org/International/questions/qa-when-lang-neg.en)
@@ -180,9 +194,11 @@ Proposed:
 
 Consider: Also in list of resources in a language, include the translators name.
 
-Open issue: What about date(s) in the footer?
-
 (Some perspectives in [Restarting W3C Volunteer Translation Tracking](https://lists.w3.org/Archives/Public/w3c-translators/2018OctDec/0011.html) e-mail thread.)
 
 Other ideas for motivation:
 * …
+
+## Misc
+
+…
