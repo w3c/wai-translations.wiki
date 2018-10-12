@@ -1,7 +1,16 @@
-## Straw Proposal
+## Straw Proposal for UI
+
+On pages with translations:
+* in breadcrumb area, right-aligned:
+> {image} Translations [+]
+When selected, displays languages.
+
+On translated page, under h1:
 
 > This is a volunteer translation. It may not directly reflect the intentions of the [current English version](@@).
-> This translation last updated: [dd-month-yyyy]. English version last updated: [dd-month-yyyy].
+
+> This translation last updated: **[dd-month-yyyy]**. English version last updated: **[dd-month-yyyy]**.
+
 > **Translator:** [Name], [Organization]. Contributors: [Name] Reviewers: [Name]. WAI thanks you for your translations work!
 
 <hr/>
@@ -77,7 +86,7 @@ List:
 * "Select Language" (in [mockup](https://wai-lang-switch-preview.netlify.com/people-use-web/))
 
 **Image options:**
-* character icons (e.g., in [mockup](https://wai-lang-switch-preview.netlify.com/people-use-web/))
+* character icons (e.g., something like in [mockup](https://wai-lang-switch-preview.netlify.com/people-use-web/))
 * world map (i18n uses) [example map](https://www.w3.org/International/getting-started/language)
    * pro: recognizable
    * con: takes up more space
@@ -97,15 +106,13 @@ How will users find these?
 * Add "Translations" to footer.
 * ?? other to make them easier to find??
 
-Proposal: [pending]
-
 ## Translations info / Disclaimer
 
 **Location:**
 * under h1 before summary _<-- proposed_
 * _[ruled out]_ in the footer. Con: not visible enough. Want both the fact that it not definitive *and* translator credit at the top.
 
-[Wording proposal at top]( https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#straw-proposal)
+[Wording straw proposal at top]( https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#straw-proposal)
 
 Wording examples (not sayin' good or bad):
 * "This is a translation. It is possible that it contains errors or is outdated compared to the English version." (W3C CSS)
@@ -129,8 +136,11 @@ Considerations:
 ## Edits to English version
 
 Need: Translators need easy way to get notification that there are changes, and see the specific changes, so they can update their translation.
-* Proposal: Translator get e-mail when the resource is updated. (How hard will this be? Could tell them to add GitHub watch list for the page – maybe that's enough?)
-* Proposal: Changes to English version are in changelog &/or diff. (Discuss details and options.)
+* Proposal: Translator get e-mail when the resource is updated.
+    * How?
+      * _[ruled out]_Just have them add GitHub watch list for the English page. Con: Will get all the traffic for all issues.
+* Proposal: Changes to English version are in changelog &/or diff.
+   * Discuss details and options. Note: GitHub diff insufficient.
 
 Need: Users (and translations managers) should be able to see if the translation is up-to-date with the English version.
 * Proposal: Translation has date of translation and automated last updated date of English version. (Give Eric something to figure out. ;-)
@@ -145,8 +155,28 @@ Ideas:
 
 ## Comment on translation vs. content
 
-@@ pending @@
+Goal: Comments on the translation itself are separate from the content.
+
+Proposed:
+* Add a box like "Help improve this page" – right above it.
+> Suggestions for translation wording
+> Use these links for comments on the translation wording itself. If you have comments on the content, please use the links under "Help improve this page".
+
+Proposed: Create new list public-wai-translations@w3.org 
+
+Note: Make sure translator is "Watching" the GitHub repo. Help them know what to do if comments come in on the content rather than the translation.
 
 ## Motivation, Recognition
 
-@@ pending @@
+Goal: Give visible recognition to translators. Motivate people to provide translations!
+
+Proposed:
+* Include translator's name at top of translation.
+* Use [i18n policy for linking]( https://www.w3.org/International/2004/06/translation.en.html#linkingrules)
+
+Consider: Also in list of resources in a language, include the translators name. 
+
+(Some perspectives in [Restarting W3C Volunteer Translation Tracking](https://lists.w3.org/Archives/Public/w3c-translators/2018OctDec/0011.html) e-mail thread.)
+
+Other ideas for motivation:
+* …
