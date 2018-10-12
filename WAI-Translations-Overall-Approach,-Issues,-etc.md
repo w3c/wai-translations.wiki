@@ -141,14 +141,15 @@ Considerations:
 
 Proposed:
 * Navigation (top and left) only translated if the linked page is in that language.
-* Do not translate footer – either page footer or site footer. Leave the date as is in the footer. (The date of translation and last updated date of English version is on the translations info box under the h1.)
+* Do not translate footer – either page footer or site footer.
+* Date: Leave the date as is in the footer. (The date of translation and last updated date of English version is on the translations info box under the h1.)
 
 ## Language negotiation and cookies
 * Background: [When to use language negotiation](https://www.w3.org/International/questions/qa-when-lang-neg.en)
 * Example: W3C i18n pages
 
 Proposed:
-* Use language negotiation
+* Use language negotiation.
 * If user selects another language, offer cookie setting like i18n does.
 
 ## Edits to English version
@@ -206,12 +207,12 @@ Other ideas for motivation:
 
 ## Instructions to Translators
 
-Proposed:
-* Point to [Translator's checklist](https://www.w3.org/International/2004/06/translation-checklist) - don't duplicate this info
-
-{@@ lots more on this … some ideas in [i18n Translation instructions](https://www.w3.org/International/2004/06/translation.en.html) & [CSS Translations](https://www.w3.org/Style/CSS/translating.en.html)}
+{@@ lots more to do/say on this … some ideas in [i18n Translation instructions](https://www.w3.org/International/2004/06/translation.en.html) & [CSS Translations](https://www.w3.org/Style/CSS/translating.en.html)}
 
 {@@ Shawn coordinate with Dom to make stuff re-usable/synched with W3C-wide info for /TR/ translations}
+
+Proposed:
+* Point to [Translator's checklist](https://www.w3.org/International/2004/06/translation-checklist) - don't duplicate this info
 
 ## Misc
 
