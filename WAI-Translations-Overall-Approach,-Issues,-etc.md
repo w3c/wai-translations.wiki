@@ -1,4 +1,4 @@
-On this page:
+_On this page:_
 * [Related info](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#related-info)
 * [Finding Translations](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#finding-translations)
    * [On resources](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#on-resource)
