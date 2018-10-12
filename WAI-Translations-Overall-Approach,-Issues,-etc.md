@@ -1,11 +1,13 @@
 ## Straw Proposal for UI
 
+**[UI mock-up](https://wai-lang-switch-preview.netlify.com/people-use-web/fr/)** tweaks to match below pending
+
 **On pages with translations**, in breadcrumb area, right-aligned:
 > {image} Translations [+]
 
 When selected, displays languages &mdash; no separating character, underlined, with current language bold.
 
-**On translated page**, under h1:
+**On translated page**, in box under h1:
 
 > This is a volunteer translation. It may not directly reflect the intentions of the [current English version](@@).
 
@@ -15,8 +17,9 @@ When selected, displays languages &mdash; no separating character, underlined, w
 
 <hr/>
 
-##_Details on this page:_##
-* [Related info](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#related-info)
+##_Details on this page:_
+_(Later Shawn will create separate GitHub issues for things we want to discuss in that way. For now, feel free to add info to this page.)_
+* [Read this](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#read-this)
 * [Finding Translations](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#finding-translations)
    * [On resources](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#on-resource)
    * [List of resources in languages](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#list-of-resources-in-language)
@@ -28,17 +31,12 @@ When selected, displays languages &mdash; no separating character, underlined, w
 * [Comments on translation vs. content](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#comment-on-translation-vs-content)
 * [Motivation, Recognition](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#motivation-recognition)
 * [Misc](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#misc)
+* [Related info](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#related-info)
 
 <hr/>
 
-## Related info
-* **Read this!: [Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**
-* [Restarting W3C Volunteer Translation Tracking](https://lists.w3.org/Archives/Public/w3c-translators/2018JulSep/0048.html). It is for /TR/ documents (not most WAI pages) for the first phase. We will coordinate to maximize efficiencies now and for possible future integration. It proposes:  based in github, minimal quality reviews, W3C automatically publish it.
-* [i18n Translation instructions](https://www.w3.org/International/2004/06/translation.en.html)
-	* [Translator's checklist](https://www.w3.org/International/2004/06/translation-checklist)
-* [CSS Translations](https://www.w3.org/Style/CSS/translating.en.html) = instructions to translators
-* [WCAG 2 Translations](https://www.w3.org/WAI/standards-guidelines/wcag/translations/)
-* [Policy for Authorized W3C Translations](https://www.w3.org/2005/02/TranslationPolicy)
+## Related This
+**Read this!: [Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**
 
 ## Finding Translations
 
@@ -83,16 +81,16 @@ List:
    * con: may not see all languages without scrolling list
 
 **Wording options:**
-* "Translations"
-* "Select Language" (in [mockup](https://wai-lang-switch-preview.netlify.com/people-use-web/))
+* "Translations", "Translations:", "Select Translation"
+* "Select Language", "Languages:"
 
 **Image options:**
 * character icons (e.g., something like in [mockup](https://wai-lang-switch-preview.netlify.com/people-use-web/))
-* world map (i18n uses) [example map](https://www.w3.org/International/getting-started/language)
+* world map (i18n uses) <https://www.w3.org/International/icons/world.gif>
    * pro: recognizable
    * con: takes up more space
-* series of characters (old WAI site used)
-* flag cluster (css uses)
+* series of characters (old WAI site used) <http://www.w3.org/WAI/images/translations-med-1>
+* flag cluster (css uses) <https://www.w3.org/Style/CSS/w3c-2010/flags>
 
 **Language list separation options** (if not in drop-down):
 * no punctuation – [i18n example](https://www.w3.org/International/getting-started/language)
@@ -110,7 +108,8 @@ Options:
 * List all resources -- example: I18N provides a full list of resources in a language with resources that haven't been translated yet in English – e.g., [list with Getting Started pages translated, others not](https://www.w3.org/International/articlelist.ar.php?changelang=ar).
 
 How will users find these?
-Proposal:
+
+Proposed:
 * On home page, in "Get Resources for…" section, add at bottom [world map image] "Translations". ("Different languages" follows better after "Get Resources for"; however, probably better to use more common "Translations".) Probably include the translations image that we settle on.
 * Add "Translations" to site footer.
 
@@ -123,7 +122,7 @@ Any other to make them easier to find:
 * under h1 before summary _<-- proposed_
 * _[ruled out]_ in the footer. Con: not visible enough. Want both the fact that it not definitive *and* translator credit at the top.
 
-[Wording straw proposal at top]( https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#straw-proposal)
+[Wording straw proposal at top of this page](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#straw-proposal)
 
 Wording examples (not sayin' good or bad):
 * "This is a translation. It is possible that it contains errors or is outdated compared to the English version." (W3C CSS)
@@ -138,26 +137,32 @@ Note: Link "English" to the English version.
 Considerations:
 * We probably don't want to **require** the navigation to be translated along with the main content.
 * If most of the site is not in the language, then it may be more annoying than helpful to have the navigation in that language.
-* Do we want to focus translators on substantive resources rather than the overview pages? If so, that lends to not translating the navigation.
+* Do we want to focus translators on substantive resources rather than the overview pages? If so, that lends to not translating the top-level navigation.
 
 Proposed:
+* Navigation (top and left) only translated if the linked page is in that language.
 * Do not translate footer – either page footer or site footer. Leave the date as is in the footer. (The date of translation and last updated date of English version is on the translations info box under the h1.)
 
 ## Language negotiation and cookies
 * Background: [When to use language negotiation](https://www.w3.org/International/questions/qa-when-lang-neg.en)
 * Example: W3C i18n pages
 
+Proposed:
+* Use language negotiation
+* If user selects another language, offer cookie setting like i18n does.
+
 ## Edits to English version
 
 Need: Translators need easy way to get notification that there are changes, and see the specific changes, so they can update their translation.
 * Proposal: Translator get e-mail when the resource is updated.
     * How?
-      * _[ruled out]_Just have them add GitHub watch list for the English page. Con: Will get all the traffic for all issues.
-* Proposal: Changes to English version are in changelog &/or diff.
-   * Discuss details and options. Note: GitHub diff insufficient.
+      * OPEN
+      * _[ruled out]_  Just have them add GitHub watch list for the English page. Con: Will get all the traffic for all issues.
+* Proposal: Changes to English version are in changelog &/or diff.<br/>Note: GitHub diff insufficient (from Shawn's experience).
+   * OPEN: Discuss details and options.
 
 Need: Users (and translations managers) should be able to see if the translation is up-to-date with the English version.
-* Proposal: Translation has date of translation and automated last updated date of English version. (Give Eric something to figure out. ;-)
+* Proposal: Translation has date of translation and automated last updated date of English version _(give Eric something to figure out ;-)_ &mdash; in the Translation info box under the h1. 
 
 ## Using GitHub, Markdown, HTML
 
@@ -169,9 +174,9 @@ Ideas:
 
 ## Comments on translation vs. content
 
-Goal: Comments on the translation itself are separate from the content.
+Goal: Comments on the translation itself are separate from comments on the content.
 
-Comment instructions options:
+**Comment instructions options:**
 * Commenting info near the bottom, right before ["Help improve this page" box](https://www.w3.org/WAI/people-use-web/#helpimprove). _<-- proposed_<br/>Maybe similar box?
 > **Suggestions for translation wording**
 
@@ -180,7 +185,7 @@ Comment instructions options:
 * _[ruled out]_ Commenting info near the top with the Translation info / Disclaimer
    * Con: too cluttering at the top. Too distracting. Hopefully won't be needed much!
 
-Proposed: Create new list public-wai-translations@w3.org 
+Proposed: Create new list public-wai-translations@w3.org &mdash; comments go to translator email with CC to that list… or maybe a separate public-wai-translations-archive@w3.org list?
 
 Note: Make sure translator is "Watching" the GitHub repo. Help them know what to do if comments come in on the content rather than the translation.
 
@@ -190,7 +195,7 @@ Goal: Give visible recognition to translators. Motivate people to provide transl
 
 Proposed:
 * Include translator's name at top of translation.
-* Use [i18n policy for linking]( https://www.w3.org/International/2004/06/translation.en.html#linkingrules)
+* Use [i18n policy for linking](https://www.w3.org/International/2004/06/translation.en.html#linkingrules)
 
 Consider: Also in list of resources in a language, include the translators name.
 
@@ -199,6 +204,25 @@ Consider: Also in list of resources in a language, include the translators name.
 Other ideas for motivation:
 * …
 
+## Instructions to Translators
+
+Proposed:
+* Point to [Translator's checklist](https://www.w3.org/International/2004/06/translation-checklist) - don't duplicate this info
+
+{@@ lots more on this … some ideas in [i18n Translation instructions](https://www.w3.org/International/2004/06/translation.en.html) & [CSS Translations](https://www.w3.org/Style/CSS/translating.en.html)}
+
+{@@ Shawn coordinate with Dom to make stuff re-usable/synched with W3C-wide info for /TR/ translations}
+
 ## Misc
 
 …
+
+## Related info
+* **Read this!: [Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**
+* [Restarting W3C Volunteer Translation Tracking](https://lists.w3.org/Archives/Public/w3c-translators/2018JulSep/0048.html). It proposes:  based in github, minimal quality reviews, W3C automatically publish it. It is for /TR/ documents (not most WAI pages) for the first phase. We will coordinate to maximize efficiencies now and for possible future integration. * [i18n Translation instructions](https://www.w3.org/International/2004/06/translation.en.html)
+	* [Translator's checklist](https://www.w3.org/International/2004/06/translation-checklist)
+* [CSS Translations](https://www.w3.org/Style/CSS/translating.en.html) = instructions to translators
+* [WCAG 2 Translations](https://www.w3.org/WAI/standards-guidelines/wcag/translations/)
+* [Policy for Authorized W3C Translations](https://www.w3.org/2005/02/TranslationPolicy)
+* … {other examples of how translations are handled in UIs, policies, etc.}
+
