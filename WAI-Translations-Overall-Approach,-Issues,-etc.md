@@ -100,6 +100,6 @@ Ideas:
 * For those who want to try/learn -- Provide instructions. Hopefully there are existing ones to point to and we don't need to make our own.
 * For those who don't want to mess with it – Will we offer that they can submit the translation in another format (e.g., word processing) and we put it in format on GitHub? Do we have sufficient resources to do it short-term and long-term? It is likely people from EOWG, IG, and other would step up to help with this.
 
-## Motivation, Recognition, etc
+## Motivation, Recognition
 
 @@ pending @@
