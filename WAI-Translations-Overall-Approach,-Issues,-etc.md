@@ -1,17 +1,21 @@
-_On this page:_
+## Straw Proposal
+
+<hr/>
+
+Details on this page:
 * [Related info](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#related-info)
 * [Finding Translations](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#finding-translations)
    * [On resources](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#on-resource)
    * [List of resources in languages](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#list-of-resources-in-language)
-* [Disclaimer](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#disclaimer)
+* [Translations info / Disclaimer]
 * [Wrapper vs. just contents](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#wrapper-versus-just-page-content-translated)
 * [Lang neg & cookies](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#language-negotiation-and-cookies)
 * [Edits to English version](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#edits-to-english-version)
 * [GitHub, Markdown, HTML](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#using-github-markdown-html)
+* Comment on translation vs. content
 * [Motivation, Recognition](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#motivation-recognition)
 
 <hr/>
-
 
 ## Related info
 * **Read this!: [Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**
@@ -29,20 +33,47 @@ _On this page:_
 
 ### On resource
 
-When on a resources, it is very clear to users that there are translation available (and not hard to get them).
+Goal: When on a resources, it is very clear to users that there are translation available (and not hard to get a translation).
 
 Examples (not sayin' good or bad): 
 * [W3C i18n pages](https://www.w3.org/International/articlelist.en.php?changelang=en) has the languages listed in a paragraph with no punctuation between them – on the right visually; after nav and before h1 in code. With world map image.
 * [W3C CSS pages](https://www.w3.org/Style/CSS/#translations) has [flags image at the top](https://www.w3.org/Style/CSS/Overview.de.html#language) that links to list at the bottom
 * Previous WAI site had an image of multiple language characters <https://www.w3.org/WAI/images/translations-med-1>.
 
-Note: Consider putting English first in list of languages since it is the definitive version (or not if it is linked in the disclaimer?).
+Note: Consider putting English first in list of languages since it is the definitive version (or not if it is linked in the disclaimer?). Or, would that make it less easy to find since rest of list is ABC order? Maybe both ABC & first?
 
-Location options:
-* in breadcrumb area
+**Location options:**
+* in breadcrumb area _<-- proposed_
+   * right aligned – pro: prettier; con: less discoverable, esp with screen magnification
+   * at end of breadcrumb – pro: easier to see; con: not as pretty
 * float right top-aligned with h1
 
-Proposal: [pending]
+**List vs. Select:**
+Select: _<-- proposed_
+* + takes up less space
+* - can't see all languages until interact with control
+List:
+* + can see all languages without needing to select anything
+* - takes up more space – [example list](https://www.w3.org/International/getting-started/language)
+
+**Select options:**
+* button expands list: [button mockup](https://wai-lang-switch-preview.netlify.com/people-use-web/) _<-- proposed_
+   *+ can see all languages when expanded
+   * + better interaction for usability & accessibility
+   * + can leave expanded (? Can that be site-wide? :-)
+* _[ruled out]_ drop-down box
+   * - more complex interaction for usability & accessibility
+   * - may not see all languages without scrolling list
+
+**Wording options:**
+* "Translations"
+* "Select Language" (in [mockup](https://wai-lang-switch-preview.netlify.com/people-use-web/))
+
+**Image options:**
+* character icons (e.g., in [mockup](https://wai-lang-switch-preview.netlify.com/people-use-web/))
+* world map (i18n uses) [example map](https://www.w3.org/International/getting-started/language) – pro: recognizable; con: takes up more space
+* series of characters (old WAI site used)
+* flag cluster (css uses)
 
 ### List of resources in language
 
@@ -59,13 +90,19 @@ How will users find these?
 
 Proposal: [pending]
 
-## Disclaimer
+## Translations info / Disclaimer
 
+**Location:**
+* under h1 before summary _<-- proposed_
+* _[ruled out]_ in the footer. Con: not visible enough. Want both the fact that it not definitive *and* translator credit at the top.
+
+**Wording:**
 Proposed:
-* Location: under h1 before summary
-* Wording: @@
+This is a volunteer translation. It may not directly reflect the intentions of the [current English version](@@).
+This translation last updated: [dd-month-yyyy]. English version last updated: [dd-month-yyyy].
+**Translator:** [Name], [Organization]. Contributors: [Name] Reviewers: [Name]. WAI thanks you for your translations work!
 
-Examples (not sayin' good or bad):
+Wording examples (not sayin' good or bad):
 * "This is a translation. It is possible that it contains errors or is outdated compared to the English version." (W3C CSS)
 * "This document is a volunteer translation. In case of deviations or errors, the current English original should be accepted as authoritative. The W3C owns the copyright on the original as described below." ([W3C i18n](https://www.w3.org/International/getting-started/index))
 * "Dear reader of this document - please note that this page is the translation of a W3C text. The original text is protected by copyright, please note the notes in the original document. The rights to the translation itself lie solely with the translator. … No guarantee can be given for any errors in the translation, the only relevant and legitimate document is the English W3C original. (may be an old version) (W3C CSS)
@@ -100,6 +137,10 @@ Some potentially good translators may not be comfortable with GitHub, Markdown, 
 Ideas:
 * For those who want to try/learn -- Provide instructions. Hopefully there are existing ones to point to and we don't need to make our own.
 * For those who don't want to mess with it – Will we offer that they can submit the translation in another format (e.g., word processing) and we put it in format on GitHub? Do we have sufficient resources to do it short-term and long-term? It is likely people from EOWG, IG, and other would step up to help with this.
+
+## Comment on translation vs. content
+
+@@ pending @@
 
 ## Motivation, Recognition
 
