@@ -66,7 +66,7 @@ List always visible:
 * con: takes up more space – [example list](https://www.w3.org/International/getting-started/language)
 
 **Select options:**
-* button expands list: [button mockup](https://wai-lang-switch-preview.netlify.com/people-use-web/) _<-- proposed_
+* button expands list: [button mockup](https://yatil.github.io/wai-people-use-web/people-use-web/) _<-- proposed_
    * pro: can see all languages when expanded
    * pro: better interaction for usability & accessibility
    * pro: can leave expanded (? Can that be site-wide? :-)
@@ -79,12 +79,12 @@ List always visible:
 * "Select Language", "Languages:"
 
 **Image options:**
-* character icons (e.g., something like in [mockup](https://wai-lang-switch-preview.netlify.com/people-use-web/))
-* world map (i18n uses) ![https://www.w3.org/International/icons/world.gif]
+* character icons (e.g., something like in [mockup](https://yatil.github.io/wai-people-use-web/people-use-web/))
+* world map (i18n uses) ![](https://www.w3.org/International/icons/world.gif)
    * pro: recognizable
    * con: takes up more space
-* series of characters (old WAI site used) ![http://www.w3.org/WAI/images/translations-med-1]
-* flag cluster (css uses) ![https://www.w3.org/Style/CSS/w3c-2010/flags]
+* series of characters (old WAI site used) ![](http://www.w3.org/WAI/images/translations-med-1)
+* flag cluster (css uses) ![](https://www.w3.org/Style/CSS/w3c-2010/flags)
 
 **Language list separation options** (if not in drop-down):
 * no punctuation – [i18n example](https://www.w3.org/International/getting-started/language)
@@ -96,7 +96,7 @@ List always visible:
 Examples (not sayin' good or bad): 
 * [W3C i18n pages](https://www.w3.org/International/articlelist.en.php?changelang=en) has the languages listed in a paragraph with no punctuation between them – on the right visually; after nav and before h1 in code. With world map image.
 * [W3C CSS pages](https://www.w3.org/Style/CSS/#translations) has [flags image at the top](https://www.w3.org/Style/CSS/Overview.de.html#language) that links to list at the bottom
-* Previous WAI site had an image of multiple language characters <https://www.w3.org/WAI/images/translations-med-1>.
+* Previous WAI site had an image of multiple language characters ![ ](https://www.w3.org/WAI/images/translations-med-1)
 
 Note: Consider putting English first in list of languages since it is the definitive version (or not if it is linked in the disclaimer?). Or, would that make it less easy to find since rest of list is ABC order? Maybe both ABC & first?
 
