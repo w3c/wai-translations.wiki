@@ -57,11 +57,11 @@ Goal: When on a resources, it is very clear to users that there are translation 
 
 **List vs. Select:**
 
-Select: _<-- proposed_
+Select to get list: _<-- proposed_
 * pro: takes up less space
 * con: can't see all languages until interact with control
 
-List:
+List always visible:
 * pro: can see all languages without needing to select anything
 * con: takes up more space – [example list](https://www.w3.org/International/getting-started/language)
 
