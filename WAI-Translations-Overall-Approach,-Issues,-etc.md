@@ -80,11 +80,11 @@ List always visible:
 
 **Image options:**
 * character icons (e.g., something like in [mockup](https://wai-lang-switch-preview.netlify.com/people-use-web/))
-* world map (i18n uses) <https://www.w3.org/International/icons/world.gif>
+* world map (i18n uses) ![https://www.w3.org/International/icons/world.gif]
    * pro: recognizable
    * con: takes up more space
-* series of characters (old WAI site used) <http://www.w3.org/WAI/images/translations-med-1>
-* flag cluster (css uses) <https://www.w3.org/Style/CSS/w3c-2010/flags>
+* series of characters (old WAI site used) ![http://www.w3.org/WAI/images/translations-med-1]
+* flag cluster (css uses) ![https://www.w3.org/Style/CSS/w3c-2010/flags]
 
 **Language list separation options** (if not in drop-down):
 * no punctuation – [i18n example](https://www.w3.org/International/getting-started/language)
