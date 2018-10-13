@@ -2,7 +2,7 @@ _(Later Shawn will create separate GitHub issues for things we want to discuss i
 
 ## UI Straw Proposal
 
-**[UI mock-up](https://wai-lang-switch-preview.netlify.com/people-use-web/fr/)** pending tweaks to match below
+**[UI mock-up](https://yatil.github.io/wai-people-use-web/people-use-web/)** pending tweaks to match below
 
 **On pages with translations**, in breadcrumb area, right-aligned:
 > {image} Translations [+]
