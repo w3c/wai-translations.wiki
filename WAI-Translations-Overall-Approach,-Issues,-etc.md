@@ -12,6 +12,7 @@ _(Later Shawn will create separate GitHub issues for things we want to discuss i
 * [GitHub, Markdown, HTML](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#using-github-markdown-html)
 * [Comments on translation vs. content]( https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#comments-on-translation-vs-content)
 * [Motivation, Recognition](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#motivation-recognition)
+* [Instructions to Translators](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#instructions-to-translators)
 * [Misc](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#misc)
 * [Related info](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#related-info)
 
@@ -28,7 +29,7 @@ See: **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-
 
 Goal: When on a resources, it is very clear to users that there are translations available, and not hard to get a translation.
 
-**Location options:**
+#### Location options
 * in breadcrumb area _<-- proposed_
    * right aligned _<-- proposed_
       * pro: prettier
@@ -38,7 +39,7 @@ Goal: When on a resources, it is very clear to users that there are translations
       * con: not as pretty
 * float right top-aligned with h1
 
-**List vs. Select:**
+#### List vs. Select
 
 Select to get list: _<-- proposed_
 * pro: takes up less space
@@ -57,14 +58,14 @@ List always visible:
    * con: more complex interaction for usability & accessibility
    * con: may not see all languages without scrolling list
 
-**Wording options:**
+#### Wording options
 * Select Language _<-- proposed_<br>Hide Language Selector
 * Languages:
 * Translations
 * Translations:
 * Select Translation
 
-**Image options:**
+#### Image options
 * ![](https://dsc.cloud/yatil/Screenshot-2018-10-17-at-19.45.37.png) character icons -- something like in [mockup](https://w3c.github.io/wai-translation-playground/people-use-web/fr/) _<-- proposed_
    * pro: similar to @@ convention
 * ![](https://www.w3.org/International/icons/world.gif)world map (i18n uses)
@@ -74,7 +75,7 @@ List always visible:
 * ![](http://www.w3.org/WAI/images/translations-med-1) series of characters (old WAI site used)
 * [other translations icons](https://duckduckgo.com/?q=translations+icons&t=h_&iax=images&ia=images)
 
-**Language list separation options** (if not in drop-down):
+#### Language list separation options
 * pipe (|) _<-- proposed_
    * pro: similar to vertical lines separating items in header nav
 * no punctuation – [i18n example](https://www.w3.org/International/getting-started/language)
@@ -82,10 +83,12 @@ List always visible:
 * slash (/)
 * comma
 
-Examples (not sayin' good or bad): 
+#### Examples (not sayin' good or bad)
 * [W3C i18n pages](https://www.w3.org/International/articlelist.en.php?changelang=en) has the languages listed in a paragraph with no punctuation between them – on the right visually; after nav and before h1 in code. With world map image.
 * [W3C CSS pages](https://www.w3.org/Style/CSS/#translations) has [flags image at the top](https://www.w3.org/Style/CSS/Overview.de.html#language) that links to list at the bottom
 * Previous WAI site had an image of multiple language characters ![ ](https://www.w3.org/WAI/images/translations-med-1)
+
+#### Other listing issues
 
 **OPEN:** Consider putting English first in list of languages since it is the definitive version (or not if it is linked in the disclaimer?). Or, would that make it less easy to find since rest of list is ABC order? Maybe both ABC & first?
 
@@ -210,9 +213,9 @@ Other ideas for motivation:
 
 ## Instructions to Translators
 
-{@@ lots more to do/say on this … some ideas in [i18n Translation instructions](https://www.w3.org/International/2004/06/translation.en.html) & [CSS Translations](https://www.w3.org/Style/CSS/translating.en.html)}
+{@@ lots to write up on this … some ideas in [i18n Translation instructions](https://www.w3.org/International/2004/06/translation.en.html) & [CSS Translations](https://www.w3.org/Style/CSS/translating.en.html)}
 
-{@@ Shawn coordinate with Dom to make stuff re-usable/synched with W3C-wide info for /TR/ translations}
+{@@ Shawn will coordinate with Dom to make stuff re-usable/synched with W3C-wide info for /TR/ translations}
 
 Misc notes of things to think about:
 * Links to other pages:
