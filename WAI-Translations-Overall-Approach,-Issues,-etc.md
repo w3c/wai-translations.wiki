@@ -1,27 +1,6 @@
 _(Later Shawn will create separate GitHub issues for things we want to discuss in that way. For now, feel free to add info to this page.)_
 
-## UI Straw Proposal
-
-**[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/fr/)
-**On pages with translations**, in breadcrumb area, right-aligned:
-> {image} Select Language [+]
-
-When selected, displays languages &mdash; no separating character, underlined, with current language bold.
-
-**On translated page**, in box under h1:
-
-> This volunteer translation might not reflect the intentions of the [English original](@@).
-
-> [checkmark icon] Status: Translation is of the latest English version. Translation last updated [dd-month-yyyy].
-
-**_or_**
-
-> [icon] **Status: English version updated since this translation. [Change log/Diff](@@)**.<br/>English version last updated: [dd-month-yyyy]. Translation last updated: [dd-month-yyyy].
-
-> **Translator:** [Name], [Organization]. Contributors: [Name] Reviewers: [Name].<br/>
-WAI thanks translators, and welcomes other [translations](@@).
-
-<hr/>
+ See: **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/fr/)**
 
 ## Details on this page:
 * [Read this](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#read-this)
@@ -42,6 +21,8 @@ WAI thanks translators, and welcomes other [translations](@@).
 
 ## Read This
 **[Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**  from W3C Internationalization
+
+See: **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/fr/)**
 
 ## Users Find Translations ("Discoverability")
 
@@ -86,7 +67,7 @@ List always visible:
 * Select Translation
 
 **Image options:**
-* character icons -- something like in [mockup](https://w3c.github.io/wai-translation-playground/people-use-web/fr/) _<-- proposed_
+* ![](https://dsc.cloud/yatil/Screenshot-2018-10-17-at-19.45.37.png) character icons -- something like in [mockup](https://w3c.github.io/wai-translation-playground/people-use-web/fr/) _<-- proposed_
    * pro: similar to @@ convention
 * ![](https://www.w3.org/International/icons/world.gif)world map (i18n uses)
    * pro: recognizable
@@ -137,18 +118,16 @@ _Proposed:_
 **_Wording Straw Proposal:_**
 
 When translation is up-to-date with English version:
-
 > This volunteer translation might not reflect the intentions of the [English original](@@).
-> [checkmark icon] Status: Translation is of the latest English version. Translation last updated [dd-month-yyyy].
-> **Translator:** [Name], [Organization]. Contributors: [Name] Reviewers: [Name].<br/>
-WAI thanks translators, and welcomes other [translations](@@).
+> ![](https://w3c.github.io/wai-website-components/components/detail/icons--check-circle.html) Translation up-to-date with English version.
+Translation updated: 00 Mon 2000. English updated: 00 Mon 2000.
+**Translator:** Name. Contributors: Name, Name. WAI thanks these translators, and welcomes other [translations](@@).
 
 When translation is **not** up-to-date with English version:
-
 > This volunteer translation might not reflect the intentions of the [English original](@@).
-> [icon] **Status: English version updated since this translation. [Change log/Diff](@@)**.<br/>English version last updated: [dd-month-yyyy]. Translation last updated: [dd-month-yyyy].
-> **Translator:** [Name], [Organization]. Contributors: [Name] Reviewers: [Name].<br/>
-WAI thanks translators, and welcomes other [translations](@@).
+> ![](https://w3c.github.io/wai-website-components/components/detail/icons--warning.html) English version updated since this translation: [Change log](@@).
+English updated: 00 Mon 2000. Translation updated: 00 Mon 2000. 
+**Translator:** Name. Contributors: Name, Name. WAI thanks these translators, and welcomes other [translations](@@).
 
 
 Wording examples (not sayin' good or bad):
