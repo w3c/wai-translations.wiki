@@ -26,7 +26,7 @@ WAI thanks translators, and welcomes other [translations](@@).
 
 ## Details on this page:
 * [Read this](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#read-this)
-* [Users Find Translations ("Discoverability")](@@)
+* [Users Find Translations ("Discoverability")](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#users-find-translations-discoverability)
    * [On resources](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#on-resource)
    * [List of resources in languages](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#list-of-resources-in-language)
 * [Translation info / Disclaimer](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#translation-info--disclaimer)
@@ -89,9 +89,9 @@ List always visible:
 **Image options:**
 * character icons -- something like in [mockup](https://yatil.github.io/wai-people-use-web/people-use-web/) _<-- proposed_
    * pro: similar to @@ convention
-* world map (i18n uses) ![](https://www.w3.org/International/icons/world.gif)
+* world map (i18n uses)
    * pro: recognizable
-   * con: takes up more space – would be hard to make a short height one that looked OK
+   * con: takes up more space – would be hard to make a short height one that looked OK![](https://www.w3.org/International/icons/world.gif)
 * series of characters (old WAI site used) ![](http://www.w3.org/WAI/images/translations-med-1)
 * flag cluster (css uses) ![](https://www.w3.org/Style/CSS/w3c-2010/flags)
 * [other translations icons](https://duckduckgo.com/?q=translations+icons&t=h_&iax=images&ia=images)
