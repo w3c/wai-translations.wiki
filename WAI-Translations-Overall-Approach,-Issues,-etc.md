@@ -44,10 +44,11 @@ Goal: When on a resources, it is very clear to users that there are translations
 Select to get list: _<-- proposed_
 * pro: takes up less space
 * con: can't see all languages until interact with control
+* con: might not recognize "language" or "translation" as easily as would recognize your language written out
 
 List always visible:
-* pro: can see all languages without needing to select anything
-* con: takes up more space – [example list](https://www.w3.org/International/getting-started/language)
+* pro: can see all languages without needing to select anything – your language written out more attention-catching
+* con: could take up a few lines and make the breadcrumb area much bigger(taller) – [example list](https://www.w3.org/International/getting-started/language)
 
 **Select options:**
 * button expands list: [button mockup](https://w3c.github.io/wai-translation-playground/people-use-web/fr/) _<-- proposed_
@@ -59,23 +60,31 @@ List always visible:
    * con: may not see all languages without scrolling list
 
 #### Wording options
-* Select Language _<-- proposed_<br>Hide Language Selector
-* Languages:
-* Translations
-* Translations:
-* Select Translation
+Note in the mockup that the toggle shows and hides the list. Then you click a linked language to select it from the list.
+* Select Language<br>Hide Language Selector _<-- in mockup_
+* Select Language<br>Hide Languages
+* Select Translation<br>Hide Translations
+* Show Translations<br>Hide Translations List
+* Show Translations<br>Close Translations List
+* Languages [just leave wording, not change when list shown]
+* Languages: [just leave wording, not change when list shown]
+* Translations: [just leave wording, not change when list shown]
+* Translations [just leave wording, not change when list shown]
 
 #### Image options
 * ![](https://dsc.cloud/yatil/Screenshot-2018-10-17-at-19.45.37.png) character icons -- something like in [mockup](https://w3c.github.io/wai-translation-playground/people-use-web/fr/) _<-- proposed_
    * pro: similar to @@ convention
 * ![](https://www.w3.org/International/icons/world.gif)world map (i18n uses)
    * pro: recognizable
-   * con: takes up more space – would be hard to make a short height one that looked OK
+   * con: takes up more space – would be hard to make a short-height one that looked OK
 * ![](https://www.w3.org/Style/CSS/w3c-2010/flags) flag cluster (css uses)
+   * pro: eye-catching
 * ![](http://www.w3.org/WAI/images/translations-med-1) series of characters (old WAI site used)
+   * pro: short height so doesn't add space
 * [other translations icons](https://duckduckgo.com/?q=translations+icons&t=h_&iax=images&ia=images)
 
 #### Language list separation options
+Note: Current language bold and not underlined.
 * pipe (|) _<-- proposed_
    * pro: similar to vertical lines separating items in header nav
 * no punctuation – [i18n example](https://www.w3.org/International/getting-started/language)
