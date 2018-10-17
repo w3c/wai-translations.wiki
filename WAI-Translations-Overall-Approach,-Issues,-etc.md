@@ -1,7 +1,5 @@
 _(Later Shawn will create separate GitHub issues for things we want to discuss in that way. For now, feel free to add info to this page.)_
 
-See: **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/fr/)** -- note that pages will have *either* the paragraph starting with "Translation up-to-date with English version." **_or_** "English version updated since this translation:". The mock-up shows both for now.
-
 ## On this page:
 * [Read this](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#read-this)
 * [Users Find Translations ("Discoverability")](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#users-find-translations-discoverability)
@@ -215,6 +213,13 @@ Other ideas for motivation:
 {@@ lots more to do/say on this … some ideas in [i18n Translation instructions](https://www.w3.org/International/2004/06/translation.en.html) & [CSS Translations](https://www.w3.org/Style/CSS/translating.en.html)}
 
 {@@ Shawn coordinate with Dom to make stuff re-usable/synched with W3C-wide info for /TR/ translations}
+
+Misc notes of things to think about:
+* Links to other pages:
+   * When the page is available in the language of the translation, use the translated title and link.
+   * When the page is *not* available in the language of the translation,<br>options/open:
+      * ? Leave the title in English and include in the link (in English) in that language, e.g., [Stories of Web Users](en anglais)](@@)
+      * ? Translate the title and include in the link (in English), e.g., "[Quelques utilisateurs du Web](en anglais)](@@)
 
 _Proposed:_
 * Point to [Translator's checklist](https://www.w3.org/International/2004/06/translation-checklist) - don't duplicate this info
