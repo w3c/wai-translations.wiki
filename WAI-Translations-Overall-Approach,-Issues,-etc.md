@@ -5,17 +5,22 @@ _(Later Shawn will create separate GitHub issues for things we want to discuss i
 **[UI mock-up](https://yatil.github.io/wai-people-use-web/people-use-web/)** pending tweaks to match below
 
 **On pages with translations**, in breadcrumb area, right-aligned:
-> {image} Translations [+]
+> {image} Select Language [+]
 
 When selected, displays languages &mdash; no separating character, underlined, with current language bold.
 
 **On translated page**, in box under h1:
 
-> This is a volunteer translation. It may not directly reflect the intentions of the [current English version](@@).
+> This volunteer translation might not reflect the intentions of the [English original](@@).
 
-> This translation last updated: **[dd-month-yyyy]**. English version last updated: **[dd-month-yyyy]**.
+> [checkmark icon] Status: Translation is of the latest English version. Translation last updated [dd-month-yyyy].
 
-> **Translator:** [Name], [Organization]. Contributors: [Name] Reviewers: [Name]. WAI thanks you for your translations work!
+**_or_**
+
+> [icon] **Status: English version updated since this translation. [Change log/Diff](@@)** English version last updated: [dd-month-yyyy]. Translation last updated: [dd-month-yyyy].
+
+> **Translator:** [Name], [Organization]. Contributors: [Name] Reviewers: [Name].<br/>
+WAI thanks translators, and welcomes other [translations](@@).
 
 <hr/>
 
@@ -37,7 +42,7 @@ When selected, displays languages &mdash; no separating character, underlined, w
 <hr/>
 
 ## Read This
-**[Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**
+**[Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**  from W3C Internationalization
 
 ## Finding Translations
 
@@ -79,17 +84,20 @@ List always visible:
 * "Select Language", "Languages:"
 
 **Image options:**
-* character icons (e.g., something like in [mockup](https://yatil.github.io/wai-people-use-web/people-use-web/))
+* character icons -- something like in [mockup](https://yatil.github.io/wai-people-use-web/people-use-web/) _<-- proposed_
+   * pro: similar to @@ convention
 * world map (i18n uses) ![](https://www.w3.org/International/icons/world.gif)
    * pro: recognizable
-   * con: takes up more space
+   * con: takes up more space – would be hard to make a short height one that looked OK
 * series of characters (old WAI site used) ![](http://www.w3.org/WAI/images/translations-med-1)
 * flag cluster (css uses) ![](https://www.w3.org/Style/CSS/w3c-2010/flags)
+* [other translations icons](https://duckduckgo.com/?q=translations+icons&t=h_&iax=images&ia=images)
 
 **Language list separation options** (if not in drop-down):
+* pipe (|) _<-- proposed_
+   * pro: similar to vertical lines separating items in header nav
 * no punctuation – [i18n example](https://www.w3.org/International/getting-started/language)
    * indeed maybe non needed since the words and characters are fairly distinct
-* pipe (|)
 * slash (/)
 * comma
 
