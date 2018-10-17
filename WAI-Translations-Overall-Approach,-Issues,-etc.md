@@ -1,4 +1,6 @@
-_(Later Shawn will create separate GitHub issues for things we want to discuss in that way. For now, feel free to add info to this page.)_
+_If you have simple edits or additions to this info, such as other pros and cons for the options, you can add them to this page. To provide more input, please:_
+* check if there is an existing **[GitHub issue](https://github.com/w3c/wai-translations/issues?utf8=%E2%9C%93&q=is%3Aissue)** for your point
+* if not, create a [new GitHub issue]( https://github.com/w3c/wai-translations/issues/new)
 
 ## On this page:
 * [Read this](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#read-this)
@@ -30,6 +32,7 @@ See: **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-
 Goal: When on a resources, it is very clear to users that there are translations available, and not hard to get a translation.
 
 #### Location options
+[GitHub 5: location for list of translations on a page] (https://github.com/w3c/wai-translations/issues/5)
 * in breadcrumb area _<-- proposed_
    * right aligned _<-- proposed_
       * pro: prettier
@@ -40,6 +43,8 @@ Goal: When on a resources, it is very clear to users that there are translations
 * float right top-aligned with h1
 
 #### List vs. Select
+
+[GitHub 6: how to list translations on a page (select, list, drop-down, etc.)]( https://github.com/w3c/wai-translations/issues/6)
 
 Select to get list: _<-- proposed_
 * pro: takes up less space
@@ -60,7 +65,10 @@ List always visible:
    * con: may not see all languages without scrolling list
 
 #### Wording options
+[GitHub 7: wording on link to show list of translations on a page]( https://github.com/w3c/wai-translations/issues/7)
+
 Note in the mockup that the toggle shows and hides the list. Then you click a linked language to select it from the list.
+
 * Select Language<br>Hide Language Selector _<-- in mockup_
 * Select Language<br>Hide Languages
 * Select Translation<br>Hide Translations
