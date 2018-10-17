@@ -32,7 +32,7 @@ See: **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-
 Goal: When on a resources, it is very clear to users that there are translations available, and not hard to get a translation.
 
 #### Location options
-[GitHub 5: location for list of translations on a page] (https://github.com/w3c/wai-translations/issues/5)
+[GitHub 5: location for list of translations on a page](https://github.com/w3c/wai-translations/issues/5)
 * in breadcrumb area _<-- proposed_
    * right aligned _<-- proposed_
       * pro: prettier
@@ -65,8 +65,6 @@ List always visible:
    * con: may not see all languages without scrolling list
 
 #### Wording options
-[GitHub 7: wording on link to show list of translations on a page]( https://github.com/w3c/wai-translations/issues/7)
-
 Note in the mockup that the toggle shows and hides the list. Then you click a linked language to select it from the list.
 
 * Select Language<br>Hide Language Selector _<-- in mockup_
@@ -78,8 +76,12 @@ Note in the mockup that the toggle shows and hides the list. Then you click a li
 * Languages: [just leave wording, not change when list shown]
 * Translations: [just leave wording, not change when list shown]
 * Translations [just leave wording, not change when list shown]
+* …_[add other options if you would like them considered]_…
+
+**Please add your perspectives on these options in [GitHub 7: wording on link to show list of translations on a page](https://github.com/w3c/wai-translations/issues/7)**
 
 #### Image options
+[GitHub4: Translations image](https://github.com/w3c/wai-translations/issues/4)
 * ![](https://dsc.cloud/yatil/Screenshot-2018-10-17-at-19.45.37.png) character icons -- something like in [mockup](https://w3c.github.io/wai-translation-playground/people-use-web/fr/) _<-- proposed_
    * pro: similar to @@ convention
 * ![](https://www.w3.org/International/icons/world.gif)world map (i18n uses)
@@ -136,6 +138,11 @@ _Proposed:_
 **_Wording Straw Proposal:_**
 
 See wording straw proposal in **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/fr/)** <br>**_NOTE_** that pages will have *either* the paragraph starting with "Translation up-to-date with English version." **_or_** "English version updated since this translation:". A page will not have both. The mock-up shows both for now just for review.
+
+GitHub issues:
+* [3: Translations disclaimer wording - in Translations Info box](https://github.com/w3c/wai-translations/issues/3)
+* [2: Translations thanks and link wording - in Translations Info box](https://github.com/w3c/wai-translations/issues/2)
+* [1: Translation up to date or not wording & icons - in Translations Info box](https://github.com/w3c/wai-translations/issues/1)
 
 **OPEN:** Info box in English or translated?
 * English:
