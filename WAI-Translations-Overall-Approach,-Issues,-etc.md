@@ -72,8 +72,8 @@ List always visible:
 * ![](https://www.w3.org/International/icons/world.gif)world map (i18n uses)
    * pro: recognizable
    * con: takes up more space – would be hard to make a short height one that looked OK
-* ![](https://www.w3.org/Style/CSS/w3c-2010/flags)flag cluster (css uses)
-* ![](http://www.w3.org/WAI/images/translations-med-1)series of characters (old WAI site used)
+* ![](https://www.w3.org/Style/CSS/w3c-2010/flags) flag cluster (css uses)
+* ![](http://www.w3.org/WAI/images/translations-med-1) series of characters (old WAI site used)
 * [other translations icons](https://duckduckgo.com/?q=translations+icons&t=h_&iax=images&ia=images)
 
 **Language list separation options** (if not in drop-down):
@@ -118,16 +118,21 @@ _Proposed:_
 **_Wording Straw Proposal:_**
 
 When translation is up-to-date with English version:
+
 > This volunteer translation might not reflect the intentions of the [English original](@@).
-> ![](https://w3c.github.io/wai-website-components/components/detail/icons--check-circle.html) Translation up-to-date with English version.
+> [icon] Translation up-to-date with English version.<br>
 Translation updated: 00 Mon 2000. English updated: 00 Mon 2000.
-**Translator:** Name. Contributors: Name, Name. WAI thanks these translators, and welcomes other [translations](@@).
+
+> **Translator:** Name. Contributors: Name, Name. WAI thanks these translators, and welcomes other [translations](@@).
 
 When translation is **not** up-to-date with English version:
+
 > This volunteer translation might not reflect the intentions of the [English original](@@).
-> ![](https://w3c.github.io/wai-website-components/components/detail/icons--warning.html) English version updated since this translation: [Change log](@@).
+
+> [icon] English version updated since this translation: [Change log](@@). <br>
 English updated: 00 Mon 2000. Translation updated: 00 Mon 2000. 
-**Translator:** Name. Contributors: Name, Name. WAI thanks these translators, and welcomes other [translations](@@).
+
+> **Translator:** Name. Contributors: Name, Name. WAI thanks these translators, and welcomes other [translations](@@).
 
 
 Wording examples (not sayin' good or bad):
