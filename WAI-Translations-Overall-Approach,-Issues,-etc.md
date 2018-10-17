@@ -2,8 +2,7 @@ _(Later Shawn will create separate GitHub issues for things we want to discuss i
 
 ## UI Straw Proposal
 
-**[UI mock-up](https://yatil.github.io/wai-people-use-web/people-use-web/)** pending tweaks to match below
-
+**[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/fr/)
 **On pages with translations**, in breadcrumb area, right-aligned:
 > {image} Select Language [+]
 
@@ -71,7 +70,7 @@ List always visible:
 * con: takes up more space – [example list](https://www.w3.org/International/getting-started/language)
 
 **Select options:**
-* button expands list: [button mockup](https://yatil.github.io/wai-people-use-web/people-use-web/) _<-- proposed_
+* button expands list: [button mockup](https://w3c.github.io/wai-translation-playground/people-use-web/fr/) _<-- proposed_
    * pro: can see all languages when expanded
    * pro: better interaction for usability & accessibility
    * pro: can leave expanded (? Can that be site-wide? :-)
@@ -87,7 +86,7 @@ List always visible:
 * Select Translation
 
 **Image options:**
-* character icons -- something like in [mockup](https://yatil.github.io/wai-people-use-web/people-use-web/) _<-- proposed_
+* character icons -- something like in [mockup](https://w3c.github.io/wai-translation-playground/people-use-web/fr/) _<-- proposed_
    * pro: similar to @@ convention
 * ![](https://www.w3.org/International/icons/world.gif)world map (i18n uses)
    * pro: recognizable
