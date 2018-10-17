@@ -26,7 +26,7 @@ WAI thanks translators, and welcomes other [translations](@@).
 
 ## Details on this page:
 * [Read this](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#read-this)
-* [Finding Translations](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#finding-translations)
+* [Users Find Translations ("Discoverability")](@@)
    * [On resources](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#on-resource)
    * [List of resources in languages](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#list-of-resources-in-language)
 * [Translation info / Disclaimer](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#translation-info--disclaimer)
@@ -44,15 +44,15 @@ WAI thanks translators, and welcomes other [translations](@@).
 ## Read This
 **[Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**  from W3C Internationalization
 
-## Finding Translations
+## Users Find Translations ("Discoverability")
 
 ### On resource
 
-Goal: When on a resources, it is very clear to users that there are translation available (and not hard to get a translation).
+Goal: When on a resources, it is very clear to users that there are translations available, and not hard to get a translation.
 
 **Location options:**
 * in breadcrumb area _<-- proposed_
-   * right aligned
+   * right aligned _<-- proposed_
       * pro: prettier
       * con: less discoverable, esp with screen magnification
    * at end of breadcrumb
@@ -80,8 +80,11 @@ List always visible:
    * con: may not see all languages without scrolling list
 
 **Wording options:**
-* "Translations", "Translations:", "Select Translation"
-* "Select Language", "Languages:"
+* Select Language _<-- proposed_
+* Languages:
+* Translations
+* Translations:
+* Select Translation
 
 **Image options:**
 * character icons -- something like in [mockup](https://yatil.github.io/wai-people-use-web/people-use-web/) _<-- proposed_
@@ -106,20 +109,21 @@ Examples (not sayin' good or bad):
 * [W3C CSS pages](https://www.w3.org/Style/CSS/#translations) has [flags image at the top](https://www.w3.org/Style/CSS/Overview.de.html#language) that links to list at the bottom
 * Previous WAI site had an image of multiple language characters ![ ](https://www.w3.org/WAI/images/translations-med-1)
 
-Note: Consider putting English first in list of languages since it is the definitive version (or not if it is linked in the disclaimer?). Or, would that make it less easy to find since rest of list is ABC order? Maybe both ABC & first?
+**OPEN:** Consider putting English first in list of languages since it is the definitive version (or not if it is linked in the disclaimer?). Or, would that make it less easy to find since rest of list is ABC order? Maybe both ABC & first?
 
 ### List of resources in language
 
 Goal: Users can get a list of WAI resources available in a specific language.
 
-Proposed:
-* On home page, in "Get Resources for…" section, add at bottom [world map image] "Translations". ("Different languages" follows better after "Get Resources for"; however, probably better to use more common "Translations".) Probably include the translations image that we settle on.
-* Add "Translations" to site footer, probably with image, too.
+_Proposed:_
+* Add "[image] Translations" in site-wide footer.
+* On home page, in "Get Resources for…" section, add at bottom.<br/>**OPEN:** Wording options:
+   *  [image] Translations
+      * pro: simpler wording, common terminology
+   * [image] Different languages
+      * pro: follows better after "Get Resources for…"
 
-Any other to make them easier to find:
-* …
-
-List only translations or all pages?:
+**OPEN:** List only translations or all pages?:
 * List only the resources that are translated.
    * Con:…Pro:…
 * List all resources -- example: I18N provides a full list of resources in a language with resources that haven't been translated yet in English – e.g., [list with Getting Started pages translated, others not](https://www.w3.org/International/articlelist.ar.php?changelang=ar).
@@ -131,7 +135,22 @@ List only translations or all pages?:
 * under h1 before summary _<-- proposed_
 * _[ruled out]_ in the footer. Con: not visible enough. Want both the fact that it not definitive *and* translator credit at the top.
 
-[Wording straw proposal at top of this page](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#straw-proposal)
+**_Wording Straw Proposal:_**
+
+When translation is up-to-date with English version:
+
+> This volunteer translation might not reflect the intentions of the [English original](@@).
+> [checkmark icon] Status: Translation is of the latest English version. Translation last updated [dd-month-yyyy].
+> **Translator:** [Name], [Organization]. Contributors: [Name] Reviewers: [Name].<br/>
+WAI thanks translators, and welcomes other [translations](@@).
+
+When translation is **not** up-to-date with English version:
+
+> This volunteer translation might not reflect the intentions of the [English original](@@).
+> [icon] **Status: English version updated since this translation. [Change log/Diff](@@)**.<br/>English version last updated: [dd-month-yyyy]. Translation last updated: [dd-month-yyyy].
+> **Translator:** [Name], [Organization]. Contributors: [Name] Reviewers: [Name].<br/>
+WAI thanks translators, and welcomes other [translations](@@).
+
 
 Wording examples (not sayin' good or bad):
 * "This is a translation. It is possible that it contains errors or is outdated compared to the English version." (W3C CSS)
@@ -139,19 +158,17 @@ Wording examples (not sayin' good or bad):
 * "Dear reader of this document - please note that this page is the translation of a W3C text. The original text is protected by copyright, please note the notes in the original document. The rights to the translation itself lie solely with the translator. … No guarantee can be given for any errors in the translation, the only relevant and legitimate document is the English W3C original. (may be an old version) (W3C CSS)
 * "This is an Authorized Translation of a W3C document. The publication of this translation followed the steps described in the Policy for W3C Authorized Translations. In case of disputes, the authoritative version of the specification is the original, English document." [W3C Authorized Translations](https://www.w3.org/2005/02/TranslationPolicy#Disclamier)
 
-Note: Link "English" to the English version.
-
 ## Wrapper versus just page content translated
 
 Considerations:
-* We probably don't want to **require** the navigation to be translated along with the main content.
 * If most of the site is not in the language, then it may be more annoying than helpful to have the navigation in that language.
+* We probably don't want to **require** the navigation to be translated along with the main content.
 * Do we want to focus translators on substantive resources rather than the overview pages? If so, that lends to not translating the top-level navigation.
 
-Proposed:
+_Proposed:_
 * Navigation (top and left) only translated if the linked page is in that language.
-* Do not translate footer – either page footer or site footer.
-* Date: Leave the date as is in the footer. (The date of translation and last updated date of English version is on the translations info box under the h1.)
+* Do not translate or change footer – either page footer or site footer.
+* Date: Leave the date as is in the original footer. (The date of translation is in the translations info box under the h1.)
 
 ## Language negotiation and cookies
 * Background: [When to use language negotiation](https://www.w3.org/International/questions/qa-when-lang-neg.en)
@@ -165,14 +182,14 @@ Proposed:
 
 Need: Translators need easy way to get notification that there are changes, and see the specific changes, so they can update their translation.
 * Proposal: Translator get e-mail when the resource is updated.
-    * How?
-      * OPEN
-      * _[ruled out]_  Just have them add GitHub watch list for the English page. Con: Will get all the traffic for all issues.
+    * **OPEN** How?
+       * @@
+      * [ruled out]_  Just have them add GitHub watch list for the English page. Con: Will get all the traffic for all issues.
 * Proposal: Changes to English version are in changelog &/or diff.<br/>Note: GitHub diff insufficient (from Shawn's experience).
-   * OPEN: Discuss details and options.
+   * **OPEN:** Discuss details and options.
 
 Need: Users (and translations managers) should be able to see if the translation is up-to-date with the English version.
-* Proposal: Translation has date of translation and automated last updated date of English version _(give Eric something to figure out ;-)_ &mdash; in the Translation info box under the h1. 
+* Proposal: Translation has date of translation and automated last updated date of English version in the Translation info box under the h1. When out-of-date, also linked to change log &/or diff.
 
 ## Using GitHub, Markdown, HTML
 
@@ -189,15 +206,19 @@ Goal: Comments on the translation itself are separate from comments on the conte
 **Comment instructions options:**
 * Commenting info near the bottom, right before ["Help improve this page" box](https://www.w3.org/WAI/people-use-web/#helpimprove). _<-- proposed_<br/>Maybe similar box?
 > **Suggestions for translation wording**
-
 > Use these links for comments on the translation wording itself. If you have comments on the content, please use the links under "Help improve this page".
 
 * _[ruled out]_ Commenting info near the top with the Translation info / Disclaimer
    * Con: too cluttering at the top. Too distracting. Hopefully won't be needed much!
 
-Proposed: Create new list public-wai-translations@w3.org &mdash; comments go to translator email with CC to that list… or maybe a separate public-wai-translations-archive@w3.org list?
+_Proposed:_ Create new list public-wai-translations@w3.org &mdash; comments go to translator email with CC to that list… or maybe a separate public-wai-translations-archive@w3.org list?
 
-Note: Make sure translator is "Watching" the GitHub repo. Help them know what to do if comments come in on the content rather than the translation.
+### Comments are seen by the right people
+Make sure translator(s) is "Watching" the translations GitHub repo. Translations "manager"(s) (probably Shawn for a while – would be good to have others, too) should watch all translations repos, too.
+
+If comments come to translations repo that are on the content rather than on the translation:
+* Create new GitHub issue in the main repo. Assign it to the current editor (if exists), chairs, team contact.
+* Then can close issue in translations repo with a pointer to where it was moved.
 
 ## Motivation, Recognition
 
