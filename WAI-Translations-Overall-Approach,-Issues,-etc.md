@@ -89,11 +89,11 @@ List always visible:
 **Image options:**
 * character icons -- something like in [mockup](https://yatil.github.io/wai-people-use-web/people-use-web/) _<-- proposed_
    * pro: similar to @@ convention
-* world map (i18n uses)
+* ![](https://www.w3.org/International/icons/world.gif)world map (i18n uses)
    * pro: recognizable
-   * con: takes up more space – would be hard to make a short height one that looked OK![](https://www.w3.org/International/icons/world.gif)
-* series of characters (old WAI site used) ![](http://www.w3.org/WAI/images/translations-med-1)
-* flag cluster (css uses) ![](https://www.w3.org/Style/CSS/w3c-2010/flags)
+   * con: takes up more space – would be hard to make a short height one that looked OK
+* ![](https://www.w3.org/Style/CSS/w3c-2010/flags)flag cluster (css uses)
+* ![](http://www.w3.org/WAI/images/translations-med-1)series of characters (old WAI site used)
 * [other translations icons](https://duckduckgo.com/?q=translations+icons&t=h_&iax=images&ia=images)
 
 **Language list separation options** (if not in drop-down):
@@ -167,7 +167,7 @@ Considerations:
 
 _Proposed:_
 * Navigation (top and left) only translated if the linked page is in that language.
-* Do not translate or change footer – either page footer or site footer.
+* Do not translate or change footer – either page footer or site footer. (Note: footer can't be pulled from current document because it could be a later updated date than the translation.)
 * Date: Leave the date as is in the original footer. (The date of translation is in the translations info box under the h1.)
 
 ## Language negotiation and cookies
