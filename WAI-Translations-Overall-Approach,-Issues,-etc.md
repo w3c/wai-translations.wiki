@@ -2,7 +2,7 @@ _(Later Shawn will create separate GitHub issues for things we want to discuss i
 
  See: **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/fr/)**
 
-## Details on this page:
+## On this page:
 * [Read this](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#read-this)
 * [Users Find Translations ("Discoverability")](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-etc#users-find-translations-discoverability)
    * [On resources](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#on-resource)
@@ -119,19 +119,16 @@ _Proposed:_
 
 When translation is up-to-date with English version:
 
-> This volunteer translation might not reflect the intentions of the [English original](@@).
+> This volunteer translation might not reflect the intentions of the [English original](@@).<br><br>
 > [icon] Translation up-to-date with English version.<br>
-Translation updated: 00 Mon 2000. English updated: 00 Mon 2000.
-
+Translation updated: 00 Mon 2000. English updated: 00 Mon 2000.<br><br>
 > **Translator:** Name. Contributors: Name, Name. WAI thanks these translators, and welcomes other [translations](@@).
 
 When translation is **not** up-to-date with English version:
 
-> This volunteer translation might not reflect the intentions of the [English original](@@).
-
+> This volunteer translation might not reflect the intentions of the [English original](@@).<br><br>
 > [icon] English version updated since this translation: [Change log](@@). <br>
-English updated: 00 Mon 2000. Translation updated: 00 Mon 2000. 
-
+English updated: 00 Mon 2000. Translation updated: 00 Mon 2000.<br><br>
 > **Translator:** Name. Contributors: Name, Name. WAI thanks these translators, and welcomes other [translations](@@).
 
 
