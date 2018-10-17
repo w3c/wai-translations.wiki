@@ -17,7 +17,7 @@ When selected, displays languages &mdash; no separating character, underlined, w
 
 **_or_**
 
-> [icon] **Status: English version updated since this translation. [Change log/Diff](@@)** English version last updated: [dd-month-yyyy]. Translation last updated: [dd-month-yyyy].
+> [icon] **Status: English version updated since this translation. [Change log/Diff](@@)**.<br/>English version last updated: [dd-month-yyyy]. Translation last updated: [dd-month-yyyy].
 
 > **Translator:** [Name], [Organization]. Contributors: [Name] Reviewers: [Name].<br/>
 WAI thanks translators, and welcomes other [translations](@@).
