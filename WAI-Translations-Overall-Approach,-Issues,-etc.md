@@ -1,6 +1,6 @@
 _(Later Shawn will create separate GitHub issues for things we want to discuss in that way. For now, feel free to add info to this page.)_
 
- See: **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/fr/)**
+See: **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/fr/)** -- note that pages will have *either* the paragraph starting with "Translation up-to-date with English version." **_or_** "English version updated since this translation:". The mock-up shows both for now.
 
 ## On this page:
 * [Read this](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#read-this)
@@ -22,7 +22,7 @@ _(Later Shawn will create separate GitHub issues for things we want to discuss i
 ## Read This
 **[Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**  from W3C Internationalization
 
-See: **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/fr/)**
+See: **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/fr/)** -- note that pages will have *either* the paragraph starting with "Translation up-to-date with English version." **_or_** "English version updated since this translation:". The mock-up shows both for now.
 
 ## Users Find Translations ("Discoverability")
 
@@ -60,7 +60,7 @@ List always visible:
    * con: may not see all languages without scrolling list
 
 **Wording options:**
-* Select Language _<-- proposed_
+* Select Language _<-- proposed_<br>Hide Language Selector
 * Languages:
 * Translations
 * Translations:
@@ -117,20 +117,15 @@ _Proposed:_
 
 **_Wording Straw Proposal:_**
 
-When translation is up-to-date with English version:
+See wording straw proposal in **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/fr/)** <br>**_NOTE_** that pages will have *either* the paragraph starting with "Translation up-to-date with English version." **_or_** "English version updated since this translation:". A page will not have both. The mock-up shows both for now just for review.
 
-> This volunteer translation might not reflect the intentions of the [English original](@@).<br><br>
-> [icon] Translation up-to-date with English version.<br>
-Translation updated: 00 Mon 2000. English updated: 00 Mon 2000.<br><br>
-> **Translator:** Name. Contributors: Name, Name. WAI thanks these translators, and welcomes other [translations](@@).
-
-When translation is **not** up-to-date with English version:
-
-> This volunteer translation might not reflect the intentions of the [English original](@@).<br><br>
-> [icon] English version updated since this translation: [Change log](@@). <br>
-English updated: 00 Mon 2000. Translation updated: 00 Mon 2000.<br><br>
-> **Translator:** Name. Contributors: Name, Name. WAI thanks these translators, and welcomes other [translations](@@).
-
+**OPEN:** Info box in English or translated?
+* English:
+   * con: some non-English speakers won't understand it 
+   * pro: can tweak text later if want
+* Translated:
+   * con: can't tweak text later if want
+   * pro: non-English speakers can understand it
 
 Wording examples (not sayin' good or bad):
 * "This is a translation. It is possible that it contains errors or is outdated compared to the English version." (W3C CSS)
@@ -154,7 +149,7 @@ _Proposed:_
 * Background: [When to use language negotiation](https://www.w3.org/International/questions/qa-when-lang-neg.en)
 * Example: W3C i18n pages
 
-Proposed:
+_Proposed:_
 * Use language negotiation.
 * If user selects another language, offer cookie setting like i18n does.
 
@@ -204,8 +199,8 @@ If comments come to translations repo that are on the content rather than on the
 
 Goal: Give visible recognition to translators. Motivate people to provide translations!
 
-Proposed:
-* Include translator's name at top of translation.
+_Proposed:_
+* Include translator's name at top of translation – in the translations info box.
 * Use [i18n policy for linking](https://www.w3.org/International/2004/06/translation.en.html#linkingrules)
 
 Consider: Also in list of resources in a language, include the translators name.
@@ -221,7 +216,7 @@ Other ideas for motivation:
 
 {@@ Shawn coordinate with Dom to make stuff re-usable/synched with W3C-wide info for /TR/ translations}
 
-Proposed:
+_Proposed:_
 * Point to [Translator's checklist](https://www.w3.org/International/2004/06/translation-checklist) - don't duplicate this info
 
 ## Misc
