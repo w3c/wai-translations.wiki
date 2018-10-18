@@ -274,7 +274,7 @@ Misc notes of things to think about:
 
 _Proposed:_
 * Point to [Translator's checklist](https://www.w3.org/International/2004/06/translation-checklist) - don't duplicate this info
-* Include in Learn More / Related info section: [Internationalization techniques: Authoring HTML & CSS https://www.w3.org/International/techniques/authoring-html.en?open=navigation] 
+* Include in Learn More / Related info section: [Internationalization techniques: Authoring HTML & CSS](https://www.w3.org/International/techniques/authoring-html.en?open=navigation)
 
 
 ## Misc
