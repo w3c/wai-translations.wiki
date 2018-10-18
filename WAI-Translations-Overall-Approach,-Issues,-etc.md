@@ -293,10 +293,9 @@ _[probably not valid with repo set up]_
 
 ~~Make sure translator(s) is "Watching" the translations GitHub repo. Translations "manager"(s) (probably Shawn for a while – would be good to have others, too) should watch all translations repos, too.~~
 
-If comments come to translations repo that are on the content rather than on the translation:
-* Create new GitHub issue in the main repo. Assign it to the current editor (if exists), chairs, team contact.
-* Then can close issue in translations repo with a pointer to where it was moved.
--->
+~~If comments come to translations repo that are on the content rather than on the translation:~~
+* ~~Create new GitHub issue in the main repo. Assign it to the current editor (if exists), chairs, team contact.~~
+* ~~Then can close issue in translations repo with a pointer to where it was moved.~~
 
 ## Motivation, Recognition
 
