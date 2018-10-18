@@ -230,6 +230,16 @@ _Proposed:_
 
 ## Edits to English version
 
+[GitHub 9: Edits to English version - process implications](https://github.com/w3c/wai-translations/issues/9)
+
+Many updates to WAI Resources will not be critical. Some might be more important, such as updates to Tutorials and Understanding WCAG docs.
+
+**OPEN** How to handle these?
+
+Example approach for i18n articles:
+* if the changes are small editorial tweaks, but involve natural language text, we typically add the new English text to the translations while waiting for translators to provide an update. If no update if forthcoming, the English text may remain there.
+* if there are substantive changes we normally add a strong warning at the top of the page and give translators a month to provide an updated translation. If that is not forthcoming, we remove the links to the out of date translation.
+
 Need: Translators need easy way to get notification that there are changes, and see the specific changes, so they can update their translation.
 * Proposal: Translator get e-mail when the resource is updated.
     * **OPEN** How?
