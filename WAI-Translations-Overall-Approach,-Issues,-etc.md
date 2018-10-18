@@ -189,14 +189,15 @@ Wording examples (not sayin' good or bad):
 
 Back-end will determine if page is available in that language. _(thanks, Eric!)_
 * Pro – will enable better user experience!
+
 Will that require extra code/markup around each link? If so, then
 * Con – more complicated code/markup needed in the translation, and thus also more QAing needed
 
 Rendering:
 * When the page is available in the language of the translation, use the translated title and don't indicate language.
-* **OPEN** When the page is *not* available in the language of the translation, <br>options:
-   * ? Title in English and include in the link "(in English)" in that language, e.g.,<br>[Stories of Web Users (en anglais)](@@)
-   * ? Title translated and include in the link "(in English)" in that language, e.g.,<br>"[Quelques utilisateurs du Web (en anglais)](@@)
+* When the page is *not* available in the language of the translation, <br>options:
+   * Title translated and include in the link "(in English)" in that language, e.g.,<br>"[Quelques utilisateurs du Web (en anglais)](@@) _<--proposed_
+   * Title in English and include in the link "(in English)" in that language, e.g.,<br>[Stories of Web Users (en anglais)](@@)
 
 ## Wrapper versus just page content translated
 
