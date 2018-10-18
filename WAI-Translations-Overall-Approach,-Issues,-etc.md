@@ -22,7 +22,7 @@ _If you have simple edits or additions to this info, such as other pros and cons
 <hr/>
 
 ## Read This
-**[Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**  from W3C Internationalization
+For background input: **[Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**  from W3C Internationalization
 
 See: **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/fr/)** -- note that pages will have *either* the paragraph starting with "Translation up-to-date with English version." **_or_** "English version updated since this translation:". The mock-up shows both for now.
 
@@ -66,7 +66,7 @@ List always visible:
    * con: may not see all languages without scrolling list
 
 #### Labelling options
-Note in the mockup that the toggle shows and hides the list. Then you click a linked language to select it from the list.
+Note in the mockup that the toggle shows and hides the list. Then users click a linked language to select it from the list.
 
 * Select Language<br>Hide Language Selector _<-- in mockup_
 * Select Language<br>Hide Languages
@@ -124,11 +124,13 @@ _Proposed:_
    * [image] Different languages
       * pro: follows better after "Get Resources for…"
 
-**OPEN:** List only translations or all pages?:
+**OPEN:** List only translations or all pages?:<br>_Note: For quite a while there will be very few translations in most languages._
 * List only the resources that are translated.
-   * Con:…Pro:…
+   * Con:…
+   * Pro:…
 * List all resources -- example: I18N provides a full list of resources in a language with resources that haven't been translated yet in English – e.g., [list with Getting Started pages translated, others not](https://www.w3.org/International/articlelist.ar.php?changelang=ar).
-   * Con:…Pro:…
+   * Con:…
+   * Pro:…
 
 ## Translation info / Disclaimer
 
@@ -244,9 +246,7 @@ Other ideas for motivation:
 * …
 
 ## Instructions to Translators
-
-{@@ lots to write up on this … some ideas in [i18n Translation instructions](https://www.w3.org/International/2004/06/translation.en.html) & [CSS Translations](https://www.w3.org/Style/CSS/translating.en.html)}
-
+**OPEN** &madsh {@@ lots to write up on this … some ideas in [i18n Translation instructions](https://www.w3.org/International/2004/06/translation.en.html) & [CSS Translations](https://www.w3.org/Style/CSS/translating.en.html)}<br>
 {@@ Shawn will coordinate with Dom to make stuff re-usable/synched with W3C-wide info for /TR/ translations}
 
 Misc notes of things to think about:
