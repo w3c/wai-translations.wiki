@@ -86,7 +86,7 @@ Note in the mockup that the toggle shows and hides the list. Then users click a 
 **Please add your perspectives on these options in [GitHub 7: wording on link to show list of translations on a page](https://github.com/w3c/wai-translations/issues/7)**
 
 #### Image options
-[GitHub4: Translations image](https://github.com/w3c/wai-translations/issues/4)
+[GitHub 4: Translations image](https://github.com/w3c/wai-translations/issues/4)
 
 Reminder of goal above: "When on a resources, it is very clear to users that there are translations available".
 
@@ -186,6 +186,8 @@ Wording examples (not sayin' good or bad):
 * "This is an Authorized Translation of a W3C document. The publication of this translation followed the steps described in the Policy for W3C Authorized Translations. In case of disputes, the authoritative version of the specification is the original, English document." [W3C Authorized Translations](https://www.w3.org/2005/02/TranslationPolicy#Disclamier)
 
 ## Language of links to other pages
+
+[GitHub 8 - Language of links to other pages](https://github.com/w3c/wai-translations/issues/8)
 
 ### For WAI pages
 
