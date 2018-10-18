@@ -1,6 +1,6 @@
 Status: Some issues on this page have proposals that are ready for input now. Other things marked "OPEN" need more thinking before there are proposals. Feel free to comment on anything now, including things marked OPEN.
 
-_If you have simple edits or additions to this info, such as other pros and cons for the options, you can add them to this big unruly page, or use GitHub issues. To provide more input, please:_
+Comments: If you have simple edits or additions to this info, such as other pros and cons for the options, you can add them to this big unruly page, or use GitHub issues. To provide more input, please:
 * check if there is an existing **[GitHub issue](https://github.com/w3c/wai-translations/issues?utf8=%E2%9C%93&q=is%3Aissue)** for your point:
    * if so, add your comment to the existing issue
    * if not, create a [new GitHub issue]( https://github.com/w3c/wai-translations/issues/new)
@@ -287,14 +287,17 @@ Goal: Comments on the translation itself are separate from comments on the conte
 
 _Proposed:_ Create new list public-wai-translations@w3.org &mdash; comments go to translator email with CC to that list… or maybe a separate public-wai-translations-archive@w3.org list?
 
+<!--
 ### Comments are seen by the right people
 
-_[probably not valid with repo set up]_<s>Make sure translator(s) is "Watching" the translations GitHub repo. Translations "manager"(s) (probably Shawn for a while – would be good to have others, too) should watch all translations repos, too.
+_[probably not valid with repo set up]_
+
+Make sure translator(s) is "Watching" the translations GitHub repo. Translations "manager"(s) (probably Shawn for a while – would be good to have others, too) should watch all translations repos, too.
 
 If comments come to translations repo that are on the content rather than on the translation:
 * Create new GitHub issue in the main repo. Assign it to the current editor (if exists), chairs, team contact.
 * Then can close issue in translations repo with a pointer to where it was moved.
-</s>
+-->
 
 ## Motivation, Recognition
 
