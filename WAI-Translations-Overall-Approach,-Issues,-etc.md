@@ -83,7 +83,7 @@ Note in the mockup that the toggle shows and hides the list. Then users click a 
 
 #### Image options
 [GitHub4: Translations image](https://github.com/w3c/wai-translations/issues/4)
-* ![](https://dsc.cloud/yatil/Screenshot-2018-10-17-at-19.45.37.png) character icons -- something like in [mockup](https://w3c.github.io/wai-translation-playground/people-use-web/fr/) _<-- proposed_
+* ![](https://dsc.cloud/yatil/translation-icon.png) character icons -- something like in [mockup](https://w3c.github.io/wai-translation-playground/people-use-web/fr/) _<-- proposed_
    * pro: similar to @@ convention
 * ![](https://www.w3.org/International/icons/world.gif)world map (i18n uses)
    * pro: recognizable
@@ -273,4 +273,3 @@ _Proposed:_
 * [WCAG 2 Translations](https://www.w3.org/WAI/standards-guidelines/wcag/translations/)
 * [Policy for Authorized W3C Translations](https://www.w3.org/2005/02/TranslationPolicy)
 * … {other examples of how translations are handled in UIs, policies, etc.}
-
