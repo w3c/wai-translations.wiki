@@ -47,19 +47,18 @@ Goal: When on a resources, it is very clear to users that there are translations
 
 [GitHub 6: how to show translations on a page (list always visible, select expand/collapse, drop-down, etc.)]( https://github.com/w3c/wai-translations/issues/6)
 
-[Cons to using a select list](https://www.w3.org/International/questions/qa-navigation-select#proscons)
-
 Select to get list: _<-- proposed_
 * pro: takes up less space
 * con: can't see all languages until interact with control
 * con: might not recognize "language" or "translation" as easily as would recognize your language written out
+* [i18n's cons to using a select list](https://www.w3.org/International/questions/qa-navigation-select#proscons)
 
 List always visible:
-* pro: can see all languages without needing to select anything – your language written out more attention-catching
+* pro: can see all languages without needing to select anything – your language written out is more attention-catching
 * con: could take up a few lines and make the breadcrumb area much bigger(taller) – [example list](https://www.w3.org/International/getting-started/language)
 
 **Select options:**
-* button expands list: [button mockup](https://w3c.github.io/wai-translation-playground/people-use-web/) _<-- proposed_
+* button expands/collapses list: [button mockup](https://w3c.github.io/wai-translation-playground/people-use-web/) _<-- proposed_
    * pro: can see all languages when expanded
    * pro: better interaction for usability & accessibility
    * pro: can leave expanded (? Can that be site-wide? :-)
