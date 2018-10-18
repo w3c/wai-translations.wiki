@@ -9,7 +9,7 @@ _If you have simple edits or additions to this info, such as other pros and cons
    * [On resources](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#on-resource)
    * [List of resources in languages](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#list-of-resources-in-language)
 * [Translation info / Disclaimer](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#translation-info--disclaimer)
-* [Links to other WAI pages](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#links-to-other-wai-pages)
+* [Language of links to other pages](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#language-of-links-to-other-pages)
 * [Wrapper vs. just contents](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#wrapper-versus-just-page-content-translated)
 * [Lang neg & cookies](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#language-negotiation-and-cookies)
 * [Edits to English version](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#edits-to-english-version)
@@ -185,7 +185,9 @@ Wording examples (not sayin' good or bad):
 * "Dear reader of this document - please note that this page is the translation of a W3C text. The original text is protected by copyright, please note the notes in the original document. The rights to the translation itself lie solely with the translator. … No guarantee can be given for any errors in the translation, the only relevant and legitimate document is the English W3C original. (may be an old version) (W3C CSS)
 * "This is an Authorized Translation of a W3C document. The publication of this translation followed the steps described in the Policy for W3C Authorized Translations. In case of disputes, the authoritative version of the specification is the original, English document." [W3C Authorized Translations](https://www.w3.org/2005/02/TranslationPolicy#Disclamier)
 
-## Links to other WAI pages
+## Language of links to other pages
+
+### For WAI pages
 
 Back-end will determine if page is available in that language. _(thanks, Eric!)_
 * Pro – will enable better user experience!
@@ -198,6 +200,11 @@ Rendering:
 * When the page is *not* available in the language of the translation, <br>options:
    * Title translated and include in the link "(in English)" in that language, e.g.,<br>"[Quelques utilisateurs du Web (en anglais)](@@) _<--proposed_
    * Title in English and include in the link "(in English)" in that language, e.g.,<br>[Stories of Web Users (en anglais)](@@)
+
+### For non-WAI pages
+Most will go to an English version, and a few might go to another language because of language negotiation. OPEN: Therefore, they should not include the language, e.g., not (in English)?
+
+OPEN: Should the links be in English or translated?
 
 ## Wrapper versus just page content translated
 
