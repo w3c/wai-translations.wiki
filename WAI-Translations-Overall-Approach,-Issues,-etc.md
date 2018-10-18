@@ -254,8 +254,8 @@ Misc notes of things to think about:
 * Links to other pages:
    * When the page is available in the language of the translation, use the translated title and link.
    * When the page is *not* available in the language of the translation,<br>options/open:
-      * ? Leave the title in English and include in the link (in English) in that language, e.g., [Stories of Web Users (en anglais)](@@)
-      * ? Translate the title and include in the link (in English), e.g., "[Quelques utilisateurs du Web (en anglais)](@@)
+      * ? Leave the title in English and include in the link "(in English)" in that language, e.g.,<br>[Stories of Web Users (en anglais)](@@)
+      * ? Translate the title and include in the link "(in English)" in that language, e.g.,<br>"[Quelques utilisateurs du Web (en anglais)](@@)
 
 _Proposed:_
 * Point to [Translator's checklist](https://www.w3.org/International/2004/06/translation-checklist) - don't duplicate this info
