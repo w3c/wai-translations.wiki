@@ -36,11 +36,11 @@ Goal: When on a resources, it is very clear to users that there are translations
 [GitHub 5: location for list of translations on a page](https://github.com/w3c/wai-translations/issues/5)
 * in breadcrumb area _<-- proposed_
    * right aligned _<-- proposed_
-      * pro: prettier, standard location for translation options
+      * pro: common location for translation options, more balanced visual design
       * con: less discoverable, esp with screen magnification
    * at end of breadcrumb
       * pro: easier to see
-      * con: not as pretty, shifts weight of page to the left, conflates use with breadcrumb, makes site harder to use
+      * con: proximity to breadcrumb could lower usability, not as balanced visual design
 * float right top-aligned with h1
 
 #### List vs. Select
@@ -83,18 +83,22 @@ Note in the mockup that the toggle shows and hides the list. Then users click a 
 
 #### Image options
 [GitHub4: Translations image](https://github.com/w3c/wai-translations/issues/4)
+
+Reminder of goal above: "When on a resources, it is very clear to users that there are translations available".
+
 * ![](https://dsc.cloud/yatil/translation-icon.png) character icons -- something like in [mockup](https://w3c.github.io/wai-translation-playground/people-use-web/fr/) _<-- proposed_
-   * pro: similar to [the quai standard language icon](https://en.wikipedia.org/wiki/Language_Icon) convention
+   * pro: similar to [the quai standard language icon](http://www.languageicon.org/)
+   * con: not as visually eye-catching as the others _(might be better in WAI-green/teal?)_
 * ![](https://www.w3.org/International/icons/world.gif)world map (i18n uses)
    * pro: recognizable
    * con: takes up more space – would be hard to make a short-height one that looked OK
-* ![](https://www.w3.org/Style/CSS/w3c-2010/flags) flag cluster (css uses)
-   * pro: eye-catching
-   * con: eye-catching, large, countries are not languages
 * ![](http://www.w3.org/WAI/images/translations-med-1) series of characters (old WAI site used)
    * pro: short height so doesn't add space
    * con: hard to understand, lot of visual noise
 * [other translations icons](https://duckduckgo.com/?q=translations+icons&t=h_&iax=images&ia=images)
+* _[ruled out]_![](https://www.w3.org/Style/CSS/w3c-2010/flags) flag cluster (css uses)
+   * pro: eye-catching
+   * con: maybe too eye-catching, [https://www.w3.org/International/questions/qa-site-conneg flags not = languages], too tall – could make a short-height one that looked OK but it would be even wider
 
 #### Language list separation options
 Note: Current language bold and not underlined.
@@ -212,6 +216,8 @@ Need: Users (and translations managers) should be able to see if the translation
 
 ## Using GitHub, Markdown, HTML
 
+[GitHub 11: Using GitHub, Markdown, HTML: translators who can't code](https://github.com/w3c/wai-translations/issues/11)
+
 Some potentially good translators may not be comfortable with GitHub, Markdown, &/or HTML. We don't want that to be a limiting factor.
 
 Ideas:
@@ -268,13 +274,15 @@ Misc notes of things to think about:
 
 _Proposed:_
 * Point to [Translator's checklist](https://www.w3.org/International/2004/06/translation-checklist) - don't duplicate this info
+* Include in Learn More / Related info section: [Internationalization techniques: Authoring HTML & CSS https://www.w3.org/International/techniques/authoring-html.en?open=navigation] 
+
 
 ## Misc
 
 …
 
 ## Related info
-* **Read this!: [Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**
+* [Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)
 * [Restarting W3C Volunteer Translation Tracking](https://lists.w3.org/Archives/Public/w3c-translators/2018JulSep/0048.html). It proposes:  based in github, minimal quality reviews, W3C automatically publish it. It is for /TR/ documents (not most WAI pages) for the first phase. We will coordinate to maximize efficiencies now and for possible future integration.
 * [i18n Translation instructions](https://www.w3.org/International/2004/06/translation.en.html)
 	* [Translator's checklist](https://www.w3.org/International/2004/06/translation-checklist)
