@@ -1,6 +1,7 @@
 _If you have simple edits or additions to this info, such as other pros and cons for the options, you can add them to this page. To provide more input, please:_
-* check if there is an existing **[GitHub issue](https://github.com/w3c/wai-translations/issues?utf8=%E2%9C%93&q=is%3Aissue)** for your point
-* if not, create a [new GitHub issue]( https://github.com/w3c/wai-translations/issues/new)
+* check if there is an existing **[GitHub issue](https://github.com/w3c/wai-translations/issues?utf8=%E2%9C%93&q=is%3Aissue)** for your point:
+   * if so, add your comment to the existing issue
+   * if not, create a [new GitHub issue]( https://github.com/w3c/wai-translations/issues/new)
 
 ## On this page:
 * [Read this](https://github.com/w3c/wai-translations/wiki/WAI-Translations-Overall-Approach,-Issues,-Etc#read-this)
@@ -64,7 +65,7 @@ List always visible:
    * con: more complex interaction for usability & accessibility
    * con: may not see all languages without scrolling list
 
-#### Wording options
+#### Labelling options
 Note in the mockup that the toggle shows and hides the list. Then you click a linked language to select it from the list.
 
 * Select Language<br>Hide Language Selector _<-- in mockup_
@@ -109,7 +110,7 @@ Note: Current language bold and not underlined.
 
 #### Other listing issues
 
-**OPEN:** Consider putting English first in list of languages since it is the definitive version (or not if it is linked in the disclaimer?). Or, would that make it less easy to find since rest of list is ABC order? Maybe both ABC & first?
+**OPEN:** Consider putting English first in list of languages since it is the definitive version (or not since it's linked in the disclaimer?). Or, would that make it less easy to find since rest of list is ABC order? Maybe both ABC & first?
 
 ### List of resources in language
 
