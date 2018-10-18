@@ -167,13 +167,13 @@ GitHub issues:
 * [2: Translations thanks and link wording - in Translations Info box](https://github.com/w3c/wai-translations/issues/2)
 * [1: Translation up to date or not wording & icons - in Translations Info box](https://github.com/w3c/wai-translations/issues/1)
 
-**OPEN:** Info box in English or translated?
-* English:
-   * con: some non-English speakers won't understand it 
-   * pro: can tweak text later if want
-* Translated:
-   * con: can't tweak text later if want
-   * pro: non-English speakers can understand it
+**Text in box translated or in English?:**
+* Translated:  _<-- proposed_
+   * pro: understandable to people who know the translated language and not English
+   * con: if change text later, have to get all translations updated
+* _[ruled out]_English:
+   * con: not understandable to people who don't know English
+   * pro: can easily tweak text later if want
 
 Wording examples (not sayin' good or bad):
 * "This is a translation. It is possible that it contains errors or is outdated compared to the English version." (W3C CSS)
