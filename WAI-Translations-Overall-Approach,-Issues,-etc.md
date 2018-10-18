@@ -98,7 +98,7 @@ Reminder of goal above: "When on a resources, it is very clear to users that the
 * [other translations icons](https://duckduckgo.com/?q=translations+icons&t=h_&iax=images&ia=images)
 * _[ruled out]_![](https://www.w3.org/Style/CSS/w3c-2010/flags) flag cluster (css uses)
    * pro: eye-catching
-   * con: maybe too eye-catching, [https://www.w3.org/International/questions/qa-site-conneg flags not = languages], too tall – could make a short-height one that looked OK but it would be even wider
+   * con: maybe too eye-catching, [flags not = languages](https://www.w3.org/International/questions/qa-site-conneg), too tall – could make a short-height one that looked OK but it would be even wider
 
 #### Language list separation options
 Note: Current language bold and not underlined.
