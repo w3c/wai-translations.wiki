@@ -36,11 +36,11 @@ Goal: When on a resources, it is very clear to users that there are translations
 [GitHub 5: location for list of translations on a page](https://github.com/w3c/wai-translations/issues/5)
 * in breadcrumb area _<-- proposed_
    * right aligned _<-- proposed_
-      * pro: prettier
+      * pro: prettier, standard location for translation options
       * con: less discoverable, esp with screen magnification
    * at end of breadcrumb
       * pro: easier to see
-      * con: not as pretty
+      * con: not as pretty, shifts weight of page to the left, conflates use with breadcrumb, makes site harder to use
 * float right top-aligned with h1
 
 #### List vs. Select
