@@ -84,23 +84,29 @@ Note in the mockup that the toggle shows and hides the list. Then users click a 
 #### Image options
 [GitHub4: Translations image](https://github.com/w3c/wai-translations/issues/4)
 * ![](https://dsc.cloud/yatil/translation-icon.png) character icons -- something like in [mockup](https://w3c.github.io/wai-translation-playground/people-use-web/fr/) _<-- proposed_
-   * pro: similar to @@ convention
+   * pro: similar to [the quai standard language icon](https://en.wikipedia.org/wiki/Language_Icon) convention
 * ![](https://www.w3.org/International/icons/world.gif)world map (i18n uses)
    * pro: recognizable
    * con: takes up more space – would be hard to make a short-height one that looked OK
 * ![](https://www.w3.org/Style/CSS/w3c-2010/flags) flag cluster (css uses)
    * pro: eye-catching
+   * con: eye-catching, large, countries are not languages
 * ![](http://www.w3.org/WAI/images/translations-med-1) series of characters (old WAI site used)
    * pro: short height so doesn't add space
+   * con: hard to understand, lot of visual noise
 * [other translations icons](https://duckduckgo.com/?q=translations+icons&t=h_&iax=images&ia=images)
 
 #### Language list separation options
 Note: Current language bold and not underlined.
 * pipe (|) _<-- proposed_
    * pro: similar to vertical lines separating items in header nav
+   * con: hard to read, does not look good, confusion with I and l, very long in screen readers
 * no punctuation – [i18n example](https://www.w3.org/International/getting-started/language)
    * indeed maybe non needed since the words and characters are fairly distinct
+   * con: makes links very hard to read, is technically inaccessible and not best practice
 * slash (/)
+   * pro: standard for such things, also used in breadcrumb, visually clear, nicely separates individual words so they can be easily read by everyone.
+
 * comma
 
 #### Examples (not sayin' good or bad)
