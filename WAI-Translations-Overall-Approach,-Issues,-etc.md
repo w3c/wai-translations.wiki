@@ -1,4 +1,4 @@
-_If you have simple edits or additions to this info, such as other pros and cons for the options, you can add them to this page. To provide more input, please:_
+_If you have simple edits or additions to this info, such as other pros and cons for the options, you can add them to this big unruly page, or use GitHub issues. To provide more input, please:_
 * check if there is an existing **[GitHub issue](https://github.com/w3c/wai-translations/issues?utf8=%E2%9C%93&q=is%3Aissue)** for your point:
    * if so, add your comment to the existing issue
    * if not, create a [new GitHub issue]( https://github.com/w3c/wai-translations/issues/new)
@@ -166,10 +166,15 @@ Goals:
 
 See wording straw proposal in **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/)** <br>**_NOTE_** that pages will have *either* the paragraph starting with "Translation up-to-date with English version." **_or_** "English version updated since this translation:". A page will not have both. The mock-up shows both for now just for review.
 
+
 GitHub issues:
 * [3: Translations disclaimer wording - in Translations Info box](https://github.com/w3c/wai-translations/issues/3)
 * [2: Translations thanks and link wording - in Translations Info box](https://github.com/w3c/wai-translations/issues/2)
 * [1: Translation up to date or not wording & icons - in Translations Info box](https://github.com/w3c/wai-translations/issues/1)
+
+** Section heading:**
+* "About this Translation" – to be translated _<--proposed_
+* in code for screen readers etc., not visible _<--proposed_
 
 **Text in box translated or in English?:**
 * Translated:  _<-- proposed_
@@ -263,6 +268,8 @@ Ideas:
 
 ## Comments on translation vs. content
 
+**OPEN:** This whole section not ready for review or comments yet.
+~~
 Goal: Comments on the translation itself are separate from comments on the content.
 
 **Comment instructions options:**
@@ -282,6 +289,8 @@ Make sure translator(s) is "Watching" the translations GitHub repo. Translations
 If comments come to translations repo that are on the content rather than on the translation:
 * Create new GitHub issue in the main repo. Assign it to the current editor (if exists), chairs, team contact.
 * Then can close issue in translations repo with a pointer to where it was moved.
+
+~~
 
 ## Motivation, Recognition
 
