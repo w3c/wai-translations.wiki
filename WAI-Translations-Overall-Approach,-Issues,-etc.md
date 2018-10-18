@@ -98,15 +98,18 @@ Note in the mockup that the toggle shows and hides the list. Then users click a 
 
 #### Language list separation options
 Note: Current language bold and not underlined.
-* pipe (|) _<-- proposed_
+* slash (/) _<-- proposed_
+   * pro: also used in breadcrumb; common for such things; (Eric thinks visually clear, nicely separates individual words so they can be easily read by everyone)
+   * (other perspectives in [GitHub 106](https://github.com/w3c/wai-website/issues/106
+))
+* pipe (|)
    * pro: similar to vertical lines separating items in header nav
-   * con: hard to read, does not look good, confusion with I and l, very long in screen readers
+   * con: confusion with I and l; very long in screen readers; (Eric thinks hard to read, does not look good)
+   * (other perspectives in [GitHub 106](https://github.com/w3c/wai-website/issues/106
+))
 * no punctuation – [i18n example](https://www.w3.org/International/getting-started/language)
-   * indeed maybe non needed since the words and characters are fairly distinct
+   * indeed maybe not needed since the words and characters are fairly distinct
    * con: makes links very hard to read, is technically inaccessible and not best practice
-* slash (/)
-   * pro: standard for such things, also used in breadcrumb, visually clear, nicely separates individual words so they can be easily read by everyone.
-
 * comma
 
 #### Examples (not sayin' good or bad)
