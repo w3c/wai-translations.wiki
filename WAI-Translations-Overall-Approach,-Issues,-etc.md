@@ -24,7 +24,7 @@ _If you have simple edits or additions to this info, such as other pros and cons
 ## Read This
 For background input: **[Guiding users to translated pages](https://www.w3.org/International/questions/qa-site-conneg)**  from W3C Internationalization
 
-See: **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/fr/)** -- note that pages will have *either* the paragraph starting with "Translation up-to-date with English version." **_or_** "English version updated since this translation:". The mock-up shows both for now.
+See: **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/)** -- note that pages will have *either* the paragraph starting with "Translation up-to-date with English version." **_or_** "English version updated since this translation:". The mock-up shows both for now.
 
 ## Users Find Translations ("Discoverability")
 
@@ -45,7 +45,9 @@ Goal: When on a resources, it is very clear to users that there are translations
 
 #### List vs. Select
 
-[GitHub 6: how to list translations on a page (select, list, drop-down, etc.)]( https://github.com/w3c/wai-translations/issues/6)
+[GitHub 6: how to show translations on a page (list always visible, select expand/collapse, drop-down, etc.)]( https://github.com/w3c/wai-translations/issues/6)
+
+[Cons to using a select list](https://www.w3.org/International/questions/qa-navigation-select#proscons)
 
 Select to get list: _<-- proposed_
 * pro: takes up less space
@@ -57,7 +59,7 @@ List always visible:
 * con: could take up a few lines and make the breadcrumb area much bigger(taller) – [example list](https://www.w3.org/International/getting-started/language)
 
 **Select options:**
-* button expands list: [button mockup](https://w3c.github.io/wai-translation-playground/people-use-web/fr/) _<-- proposed_
+* button expands list: [button mockup](https://w3c.github.io/wai-translation-playground/people-use-web/) _<-- proposed_
    * pro: can see all languages when expanded
    * pro: better interaction for usability & accessibility
    * pro: can leave expanded (? Can that be site-wide? :-)
@@ -86,7 +88,7 @@ Note in the mockup that the toggle shows and hides the list. Then users click a 
 
 Reminder of goal above: "When on a resources, it is very clear to users that there are translations available".
 
-* ![](https://dsc.cloud/yatil/translation-icon.png) character icons -- something like in [mockup](https://w3c.github.io/wai-translation-playground/people-use-web/fr/) _<-- proposed_
+* ![](https://dsc.cloud/yatil/translation-icon.png) character icons -- something like in [mockup](https://w3c.github.io/wai-translation-playground/people-use-web/) _<-- proposed_
    * pro: similar to [the quai standard language icon](http://www.languageicon.org/)
    * con: not as visually eye-catching as the others _(might be better in WAI-green/teal?)_
 * ![](https://www.w3.org/International/icons/world.gif)world map (i18n uses)
@@ -160,7 +162,7 @@ Goals:
 
 **_Wording Straw Proposal:_**
 
-See wording straw proposal in **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/fr/)** <br>**_NOTE_** that pages will have *either* the paragraph starting with "Translation up-to-date with English version." **_or_** "English version updated since this translation:". A page will not have both. The mock-up shows both for now just for review.
+See wording straw proposal in **[UI mock-up](https://w3c.github.io/wai-translation-playground/people-use-web/)** <br>**_NOTE_** that pages will have *either* the paragraph starting with "Translation up-to-date with English version." **_or_** "English version updated since this translation:". A page will not have both. The mock-up shows both for now just for review.
 
 GitHub issues:
 * [3: Translations disclaimer wording - in Translations Info box](https://github.com/w3c/wai-translations/issues/3)
