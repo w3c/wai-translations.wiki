@@ -287,12 +287,11 @@ Goal: Comments on the translation itself are separate from comments on the conte
 
 _Proposed:_ Create new list public-wai-translations@w3.org &mdash; comments go to translator email with CC to that list… or maybe a separate public-wai-translations-archive@w3.org list?
 
-<!--
 ### Comments are seen by the right people
 
 _[probably not valid with repo set up]_
 
-Make sure translator(s) is "Watching" the translations GitHub repo. Translations "manager"(s) (probably Shawn for a while – would be good to have others, too) should watch all translations repos, too.
+~~Make sure translator(s) is "Watching" the translations GitHub repo. Translations "manager"(s) (probably Shawn for a while – would be good to have others, too) should watch all translations repos, too.~~
 
 If comments come to translations repo that are on the content rather than on the translation:
 * Create new GitHub issue in the main repo. Assign it to the current editor (if exists), chairs, team contact.
