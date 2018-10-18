@@ -1,3 +1,5 @@
+Status: Some issues on this page have proposals that are ready for input now. Other things marked "OPEN" need more thinking before there are proposals. Feel free to comment on anything now, including things marked OPEN.
+
 _If you have simple edits or additions to this info, such as other pros and cons for the options, you can add them to this big unruly page, or use GitHub issues. To provide more input, please:_
 * check if there is an existing **[GitHub issue](https://github.com/w3c/wai-translations/issues?utf8=%E2%9C%93&q=is%3Aissue)** for your point:
    * if so, add your comment to the existing issue
@@ -172,7 +174,7 @@ GitHub issues:
 * [2: Translations thanks and link wording - in Translations Info box](https://github.com/w3c/wai-translations/issues/2)
 * [1: Translation up to date or not wording & icons - in Translations Info box](https://github.com/w3c/wai-translations/issues/1)
 
-** Section heading:**
+**Section heading:**
 * "About this Translation" – to be translated _<--proposed_
 * in code for screen readers etc., not visible _<--proposed_
 
@@ -180,7 +182,7 @@ GitHub issues:
 * Translated:  _<-- proposed_
    * pro: understandable to people who know the translated language and not English
    * con: if change text later, have to get all translations updated
-* _[ruled out]_English:
+*  _[ruled out]_  English:
    * con: not understandable to people who don't know English
    * pro: can easily tweak text later if want
 
@@ -245,11 +247,13 @@ Example approach for i18n articles:
 * if the changes are small editorial tweaks, but involve natural language text, we typically add the new English text to the translations while waiting for translators to provide an update. If no update if forthcoming, the English text may remain there.
 * if there are substantive changes we normally add a strong warning at the top of the page and give translators a month to provide an updated translation. If that is not forthcoming, we remove the links to the out of date translation.
 
-Need: Translators need easy way to get notification that there are changes, and see the specific changes, so they can update their translation.
+Need: Translators need easy way to get notification that there are changes, and see the specific changes, so they can update their translation. Ideally, they would get some advanced notice of changes coming, e.g., when the resources goes to EOWG for final approval.
+
 * Proposal: Translator get e-mail when the resource is updated.
     * **OPEN** How?
        * @@
-      * _[ruled out]_  Just have them add GitHub watch list for the English page. Con: Will get all the traffic for all issues.
+      * _[ruled out]_  Just have them add GitHub watch list for the English page. Con: Will get all the traffic for all issues. (While some might like that and chose it, for others it will be unnecessary clutter and they will ignore it, and thus miss legitimate notification that English updates are ready for translation updates.)
+
 * Proposal: Changes to English version are in changelog &/or diff.<br/>Note: GitHub diff insufficient (from Shawn's experience).
    * **OPEN:** Discuss details and options.
 
@@ -268,9 +272,9 @@ Ideas:
 
 ## Comments on translation vs. content
 
-**OPEN:** This whole section not ready for review or comments yet.
-~~
 Goal: Comments on the translation itself are separate from comments on the content.
+
+**NOT YET: This section not yet ready for review or comment.**
 
 **Comment instructions options:**
 * Commenting info near the bottom, right before ["Help improve this page" box](https://www.w3.org/WAI/people-use-web/#helpimprove). _<-- proposed_<br/>Maybe similar box?
@@ -284,13 +288,13 @@ Goal: Comments on the translation itself are separate from comments on the conte
 _Proposed:_ Create new list public-wai-translations@w3.org &mdash; comments go to translator email with CC to that list… or maybe a separate public-wai-translations-archive@w3.org list?
 
 ### Comments are seen by the right people
-Make sure translator(s) is "Watching" the translations GitHub repo. Translations "manager"(s) (probably Shawn for a while – would be good to have others, too) should watch all translations repos, too.
+
+_[probably not valid with repo set up]_<s>Make sure translator(s) is "Watching" the translations GitHub repo. Translations "manager"(s) (probably Shawn for a while – would be good to have others, too) should watch all translations repos, too.
 
 If comments come to translations repo that are on the content rather than on the translation:
 * Create new GitHub issue in the main repo. Assign it to the current editor (if exists), chairs, team contact.
 * Then can close issue in translations repo with a pointer to where it was moved.
-
-~~
+</s>
 
 ## Motivation, Recognition
 
