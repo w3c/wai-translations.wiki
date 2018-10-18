@@ -40,8 +40,10 @@ Goal: When on a resources, it is very clear to users that there are translations
       * con: less discoverable, esp with screen magnification
    * at end of breadcrumb
       * pro: easier to see
-      * con: proximity to breadcrumb could lower usability, not as balanced visual design
+      * con: proximity to breadcrumb probably lower usability, not as balanced visual design
 * float right top-aligned with h1
+   * con: list of languages would often cause the h1 to wrap more &/or bump the summary box down quite a bit leaving lots of empty space under the h1 
+   * con: If use expand/collapse to show list (rather than all languages visible at all times), one perspectives is that it visually and functionally works better in the breadcrumb area
 
 #### List vs. Select
 
