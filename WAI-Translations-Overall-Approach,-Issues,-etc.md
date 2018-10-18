@@ -194,7 +194,7 @@ Need: Translators need easy way to get notification that there are changes, and 
 * Proposal: Translator get e-mail when the resource is updated.
     * **OPEN** How?
        * @@
-      * [ruled out]_  Just have them add GitHub watch list for the English page. Con: Will get all the traffic for all issues.
+      * _[ruled out]_  Just have them add GitHub watch list for the English page. Con: Will get all the traffic for all issues.
 * Proposal: Changes to English version are in changelog &/or diff.<br/>Note: GitHub diff insufficient (from Shawn's experience).
    * **OPEN:** Discuss details and options.
 
@@ -216,6 +216,7 @@ Goal: Comments on the translation itself are separate from comments on the conte
 **Comment instructions options:**
 * Commenting info near the bottom, right before ["Help improve this page" box](https://www.w3.org/WAI/people-use-web/#helpimprove). _<-- proposed_<br/>Maybe similar box?
 > **Suggestions for translation wording**
+
 > Use these links for comments on the translation wording itself. If you have comments on the content, please use the links under "Help improve this page".
 
 * _[ruled out]_ Commenting info near the top with the Translation info / Disclaimer
@@ -246,15 +247,15 @@ Other ideas for motivation:
 * …
 
 ## Instructions to Translators
-**OPEN** &madsh {@@ lots to write up on this … some ideas in [i18n Translation instructions](https://www.w3.org/International/2004/06/translation.en.html) & [CSS Translations](https://www.w3.org/Style/CSS/translating.en.html)}<br>
-{@@ Shawn will coordinate with Dom to make stuff re-usable/synched with W3C-wide info for /TR/ translations}
+**OPEN** &mdash; {@@ lots to write up on this … some ideas in [i18n Translation instructions](https://www.w3.org/International/2004/06/translation.en.html) & [CSS Translations](https://www.w3.org/Style/CSS/translating.en.html)}<br>
+{@@ Shawn coordinating with Dom to make stuff re-usable/synched with W3C-wide info for /TR/ translations, as much as feasible}
 
 Misc notes of things to think about:
 * Links to other pages:
    * When the page is available in the language of the translation, use the translated title and link.
    * When the page is *not* available in the language of the translation,<br>options/open:
-      * ? Leave the title in English and include in the link (in English) in that language, e.g., [Stories of Web Users](en anglais)](@@)
-      * ? Translate the title and include in the link (in English), e.g., "[Quelques utilisateurs du Web](en anglais)](@@)
+      * ? Leave the title in English and include in the link (in English) in that language, e.g., [Stories of Web Users (en anglais)](@@)
+      * ? Translate the title and include in the link (in English), e.g., "[Quelques utilisateurs du Web (en anglais)](@@)
 
 _Proposed:_
 * Point to [Translator's checklist](https://www.w3.org/International/2004/06/translation-checklist) - don't duplicate this info
