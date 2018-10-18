@@ -131,6 +131,13 @@ _Proposed:_
 
 ## Translation info / Disclaimer
 
+Goals:
+* Caution that it might miss some points.<br>We often carefully nuance the way things are worded. Translations – especially by people not involved in the WG discussions – might miss those nuances. The translation could even unintentionally say the **opposite of what we intend**. Thus, the motivation for a "disclaimer".
+* Show if the translation is up-to-date with the English version.
+* Given clear credit to the translators and contributors.
+* Link to definitive English version.
+* [lower priority] Encourage other translations.
+
 **Location:**
 * under h1 before summary _<-- proposed_
 * _[ruled out]_ in the footer. Con: not visible enough. Want both the fact that it not definitive *and* translator credit at the top.
