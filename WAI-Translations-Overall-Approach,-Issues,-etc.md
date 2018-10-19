@@ -1,3 +1,8 @@
+
+<hr>
+**IMPORTANT: Updates coming based on input on 19 October. Please check back later today!** 
+<hr>
+
 Status: Some issues on this page have proposals that are ready for input now. Other things marked "OPEN" need more thinking before there are proposals. Feel free to comment on anything now, including things marked OPEN.
 
 Comments: If you have simple edits or additions to this info, such as other pros and cons for the options, you can add them to this big unruly page, or use GitHub issues. To provide more input, please:
