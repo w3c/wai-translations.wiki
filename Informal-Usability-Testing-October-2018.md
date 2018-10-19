@@ -1,4 +1,6 @@
-## Two ideas for informal usability testing
+**NOTE: This is being updated based on input from 19 October. Below is not accurate now...**
+
+## ~~Two ideas for informal usability testing~~
 
 1. Say: "I'm going to show you a web page. I'd like you to 'think out loud' &mdash; that is, just tell me everything that you see on the page."
  - Open <https://w3c.github.io/wai-translation-playground/people-use-web/>
