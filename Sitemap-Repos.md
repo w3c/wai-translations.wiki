@@ -91,7 +91,7 @@ Source: https://www.w3.org/WAI/sitemap/
   - [WCAG-EM Overview: Website Accessibility Conformance Evaluation Methodology](https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/ ) &rarr; [wai-wcag-em-overview](https://github.com/w3c/wai-wcag-em-overview)
   - [WCAG-EM Report Tool: Website Accessibility Evaluation Report Generator ](https://www.w3.org/WAI/eval/report-tool/) &rarr; [wai-wcag-em-report-tool](https://github.com/w3c/wai-wcag-em-report-tool)
   - [Template for Accessibility Evaluation Reports](https://www.w3.org/WAI/test-evaluate/report-template/ ) &rarr; [wai-eval-report-templates](https://github.com/w3c/wai-eval-report-templates)
-  - [ATAG Report Tool](https://www.w3.org/WAI/eval/report-tool/) &rarr; [wai-wcag-em-report-tool](https://github.com/w3c/wai-wcag-em-report-tool)
+  - [ATAG Report Tool](https://www.w3.org/WAI/atag/report-tool/) &rarr; [wai-atag-report-tool](https://github.com/w3c/wai-atag-report-tool)
 - For Developers of Test Tools and Methodologies
   - [About WCAG 2 Test Rules](https://www.w3.org/standards-guidelines/act/rules/about/), [All WCAG 2 Test Rules List](https://www.w3.org/standards-guidelines/act/rules/) &rarr; (Warning - 404)
 - People
