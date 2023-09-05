@@ -36,23 +36,23 @@ Source: https://www.w3.org/WAI/sitemap/
 - [Using WAI Material: Permission to Use with Attribution](https://www.w3.org/WAI/about/usingWAImaterial ) &rarr; [wai-about-wai](https://github.com/w3c/wai-about-wai)
 
 ## Accessibility Fundamentals
-- [Introduction to Web Accessibility](https://www.w3.org/WAI/fundamentals/accessibility-intro/ ) &rarr; [](https://github.com/w3c/)
-  - [Video Introduction to Web Accessibility and W3C Standards](https://www.w3.org/WAI/videos/standards-and-benefits ) &rarr; [](https://github.com/w3c/)
-- [Accessibility: It’s About People](https://www.w3.org/WAI/people/ ) &rarr; [](https://github.com/w3c/)
+- [Introduction to Web Accessibility](https://www.w3.org/WAI/fundamentals/accessibility-intro/ ) &rarr; [wai-intro-accessibility](https://github.com/w3c/wai-intro-accessibility)
+  - [Video Introduction to Web Accessibility and W3C Standards](https://www.w3.org/WAI/videos/standards-and-benefits ) &rarr; [wai-video-standards-and-benefits](https://github.com/w3c/wai-video-standards-and-benefits)
+- [Accessibility: It’s About People](https://www.w3.org/WAI/people/ ) &rarr; [wai-fundamentals-overview](https://github.com/w3c/wai-fundamentals-overview)
   - [Web Accessibility Perspectives: Explore the Impact and Benefits for Everyone](https://www.w3.org/WAI/perspective-videos/) — 10 short videos
-  - [How People with Disabilities Use the Web](https://www.w3.org/WAI/people-use-web/ ) &rarr; [](https://github.com/w3c/)
-    - [Stories of Web Users](https://www.w3.org/WAI/people-use-web/user-stories/ ) &rarr; [](https://github.com/w3c/)
-    - [Diverse Abilities and Barriers](https://www.w3.org/WAI/people-use-web/abilities-barriers/ ) &rarr; [](https://github.com/w3c/)
-    - [Tools and Techniques](https://www.w3.org/WAI/people-use-web/tools-techniques/ ) &rarr; [](https://github.com/w3c/)
-  - [Older Users and Accessibility: Meeting the Needs of Ageing Web Users](https://www.w3.org/WAI/older-users/ ) &rarr; [](https://github.com/w3c/)
-    - [Developing Websites for Older People: How Web Content Accessibility Guidelines (WCAG) 2.0 Applies](https://www.w3.org/WAI/older-users/developing/ ) &rarr; [](https://github.com/w3c/)
-    - [Overview of “Web Accessibility for Older Users: A Literature Review”](https://www.w3.org/WAI/older-users/literature/ ) &rarr; [](https://github.com/w3c/)
-  - [Accessibility, Usability, Inclusion](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/ ) &rarr; [](https://github.com/w3c/)
-- [Essential Components of Web Accessibility](https://www.w3.org/WAI/fundamentals/components/ ) &rarr; [](https://github.com/w3c/)
-- [Accessibility Principles](https://www.w3.org/WAI/fundamentals/accessibility-principles/ ) &rarr; [](https://github.com/w3c/)
+  - [How People with Disabilities Use the Web](https://www.w3.org/WAI/people-use-web/ ) &rarr; [wai-people-use-web](https://github.com/w3c/wai-people-use-web)
+    - [Stories of Web Users](https://www.w3.org/WAI/people-use-web/user-stories/ ) &rarr; [wai-people-use-web](https://github.com/w3c/wai-people-use-web)
+    - [Diverse Abilities and Barriers](https://www.w3.org/WAI/people-use-web/abilities-barriers/ ) &rarr; [wai-people-use-web](https://github.com/w3c/wai-people-use-web)
+    - [Tools and Techniques](https://www.w3.org/WAI/people-use-web/tools-techniques/ ) &rarr; [wai-people-use-web](https://github.com/w3c/wai-people-use-web)
+  - [Older Users and Accessibility: Meeting the Needs of Ageing Web Users](https://www.w3.org/WAI/older-users/ ) &rarr; [wai-older-users](https://github.com/w3c/wai-older-users)
+    - [Developing Websites for Older People: How Web Content Accessibility Guidelines (WCAG) 2.0 Applies](https://www.w3.org/WAI/older-users/developing/ ) &rarr; [wai-older-users](https://github.com/w3c/wai-older-users)
+    - [Overview of “Web Accessibility for Older Users: A Literature Review”](https://www.w3.org/WAI/older-users/literature/ ) &rarr; [wai-older-users](https://github.com/w3c/wai-older-users)
+  - [Accessibility, Usability, Inclusion](https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/ ) &rarr; [wai-inclusion](https://github.com/w3c/wai-inclusion)
+- [Essential Components of Web Accessibility](https://www.w3.org/WAI/fundamentals/components/ ) &rarr; [wai-components](https://github.com/w3c/wai-components)
+- [Accessibility Principles](https://www.w3.org/WAI/fundamentals/accessibility-principles/ ) &rarr; [wai-accessibility-principles](https://github.com/w3c/wai-accessibility-principles)
 - Digital Accessibility Courses
-  - [Digital Accessibility Foundations — Free Online Course](https://www.w3.org/WAI/courses/foundations-course/ ) &rarr; [](https://github.com/w3c/)
-  - [Course List of Digital Accessibility Education, Training, and Certification](https://www.w3.org/WAI/courses/list/ ) &rarr; [](https://github.com/w3c/)
+  - [Digital Accessibility Foundations — Free Online Course](https://www.w3.org/WAI/courses/foundations-course/ ) &rarr; [wai-fundamentals-overview](https://github.com/w3c/wai-fundamentals-overview)
+  - [Course List of Digital Accessibility Education, Training, and Certification](https://www.w3.org/WAI/courses/list/ ) &rarr; [wai-course-list](https://github.com/w3c/wai-course-list)
 
 ## Planning & Policies
 - [Planning and Policies Overview](https://www.w3.org/WAI/planning/ ) &rarr; [](https://github.com/w3c/)
