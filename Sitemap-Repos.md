@@ -55,95 +55,95 @@ Source: https://www.w3.org/WAI/sitemap/
   - [Course List of Digital Accessibility Education, Training, and Certification](https://www.w3.org/WAI/courses/list/ ) &rarr; [wai-course-list](https://github.com/w3c/wai-course-list)
 
 ## Planning & Policies
-- [Planning and Policies Overview](https://www.w3.org/WAI/planning/ ) &rarr; [](https://github.com/w3c/)
-- [Web Accessibility First Aid: Approaches for Interim Repairs](https://www.w3.org/WAI/planning/interim-repairs/ ) &rarr; [](https://github.com/w3c/)
-- [Planning and Managing Web Accessibility](https://www.w3.org/WAI/planning-and-managing/ ) &rarr; [](https://github.com/w3c/)
-  - [Initiate](https://www.w3.org/WAI/planning-and-managing/initiate/ ) &rarr; [](https://github.com/w3c/)
-  - [Plan](https://www.w3.org/WAI/planning-and-managing/plan/ ) &rarr; [](https://github.com/w3c/)
-  - [Implement](https://www.w3.org/WAI/planning-and-managing/implement/ ) &rarr; [](https://github.com/w3c/)
-  - [Sustain](https://www.w3.org/WAI/planning-and-managing/sustain/ ) &rarr; [](https://github.com/w3c/)
-- [Developing Organizational Policies on Web Accessibility](https://www.w3.org/WAI/planning/org-policies/ ) &rarr; [](https://github.com/w3c/)
-- [Developing an Accessibility Statement](https://www.w3.org/WAI/planning/statements/ ) &rarr; [](https://github.com/w3c/)
-- [Involving Users in Web Projects for Better, Easier Accessibility](https://www.w3.org/WAI/planning/involving-users/ ) &rarr; [](https://github.com/w3c/)
-- [International Laws & Policies](https://www.w3.org/WAI/policies/ ) &rarr; [](https://github.com/w3c/)
+- [Planning and Policies Overview](https://www.w3.org/WAI/planning/ ) &rarr; [wai-plan-policies-overview](https://github.com/w3c/wai-plan-policies-overview)
+- [Web Accessibility First Aid: Approaches for Interim Repairs](https://www.w3.org/WAI/planning/interim-repairs/ ) &rarr; [wai-first-aid](https://github.com/w3c/wai-first-aid)
+- [Planning and Managing Web Accessibility](https://www.w3.org/WAI/planning-and-managing/ ) &rarr; [wai-planning-and-managing](https://github.com/w3c/wai-planning-and-managing)
+  - [Initiate](https://www.w3.org/WAI/planning-and-managing/initiate/ ) &rarr; [wai-planning-and-managing](https://github.com/w3c/wai-planning-and-managing)
+  - [Plan](https://www.w3.org/WAI/planning-and-managing/plan/ ) &rarr; [wai-planning-and-managing](https://github.com/w3c/wai-planning-and-managing)
+  - [Implement](https://www.w3.org/WAI/planning-and-managing/implement/ ) &rarr; [wai-planning-and-managing](https://github.com/w3c/wai-planning-and-managing)
+  - [Sustain](https://www.w3.org/WAI/planning-and-managing/sustain/ ) &rarr; [wai-planning-and-managing](https://github.com/w3c/wai-planning-and-managing)
+- [Developing Organizational Policies on Web Accessibility](https://www.w3.org/WAI/planning/org-policies/ ) &rarr; [wai-org-policies](https://github.com/w3c/wai-org-policies)
+- [Developing an Accessibility Statement](https://www.w3.org/WAI/planning/statements/ ) &rarr; [wai-statements](https://github.com/w3c/wai-statements)
+- [Involving Users in Web Projects for Better, Easier Accessibility](https://www.w3.org/WAI/planning/involving-users/ ) &rarr; [wai-InvolveUsersAll](https://github.com/w3c/wai-InvolveUsersAll)
+- [International Laws & Policies](https://www.w3.org/WAI/policies/ ) &rarr; [wai-policies-prototype](https://github.com/w3c/wai-policies-prototype)
 
 ## Design & Develop
-- [Design and Develop Overview](https://www.w3.org/WAI/design-develop/ ) &rarr; [](https://github.com/w3c/)
-- [Tips for Writing for Web Accessibility](https://www.w3.org/WAI/tips/writing/ ) &rarr; [](https://github.com/w3c/)
-- [Tips for Designing for Web Accessibility](https://www.w3.org/WAI/tips/designing/ ) &rarr; [](https://github.com/w3c/)
-- [Tips for Developing for Web Accessibility](https://www.w3.org/WAI/tips/developing/ ) &rarr; [](https://github.com/w3c/)
-- [Making Audio and Video Media Accessible](https://www.w3.org/WAI/media/av/ ) &rarr; [](https://github.com/w3c/)
-- [Web Accessibility Tutorials](https://www.w3.org/WAI/tutorials/ ) &rarr; [](https://github.com/w3c/)
-  - [Page Structure Tutorial](https://www.w3.org/WAI/tutorials/page-structure/ ) &rarr; [](https://github.com/w3c/)
-  - [Menus Tutorial](https://www.w3.org/WAI/tutorials/menus/ ) &rarr; [](https://github.com/w3c/)
-  - [Images Tutorial](https://www.w3.org/WAI/tutorials/images/ ) &rarr; [](https://github.com/w3c/)
-  - [Tables Tutorial](https://www.w3.org/WAI/tutorials/tables/ ) &rarr; [](https://github.com/w3c/)
-  - [Forms Tutorial](https://www.w3.org/WAI/tutorials/forms/ ) &rarr; [](https://github.com/w3c/)
-  - [Carousels Tutorial](https://www.w3.org/WAI/tutorials/carousels/ ) &rarr; [](https://github.com/w3c/)
+- [Design and Develop Overview](https://www.w3.org/WAI/design-develop/ ) &rarr; [wai-design-develop-overview](https://github.com/w3c/wai-design-develop-overview)
+- [Tips for Writing for Web Accessibility](https://www.w3.org/WAI/tips/writing/ ) &rarr; [wai-quick-start](https://github.com/w3c/wai-quick-start)
+- [Tips for Designing for Web Accessibility](https://www.w3.org/WAI/tips/designing/ ) &rarr; [wai-quick-start](https://github.com/w3c/wai-quick-start)
+- [Tips for Developing for Web Accessibility](https://www.w3.org/WAI/tips/developing/ ) &rarr; [wai-quick-start](https://github.com/w3c/wai-quick-start)
+- [Making Audio and Video Media Accessible](https://www.w3.org/WAI/media/av/ ) &rarr; [wai-media-guide](https://github.com/w3c/wai-media-guide)
+- [Web Accessibility Tutorials](https://www.w3.org/WAI/tutorials/ ) &rarr; [wai-tutorials](https://github.com/w3c/wai-tutorials)
+  - [Page Structure Tutorial](https://www.w3.org/WAI/tutorials/page-structure/ ) &rarr; [wai-tutorials](https://github.com/w3c/wai-tutorials)
+  - [Menus Tutorial](https://www.w3.org/WAI/tutorials/menus/ ) &rarr; [wai-tutorials](https://github.com/w3c/wai-tutorials)
+  - [Images Tutorial](https://www.w3.org/WAI/tutorials/images/ ) &rarr; [wai-tutorials](https://github.com/w3c/wai-tutorials)
+  - [Tables Tutorial](https://www.w3.org/WAI/tutorials/tables/ ) &rarr; [wai-tutorials](https://github.com/w3c/wai-tutorials)
+  - [Forms Tutorial](https://www.w3.org/WAI/tutorials/forms/ ) &rarr; [wai-tutorials](https://github.com/w3c/wai-tutorials)
+  - [Carousels Tutorial](https://www.w3.org/WAI/tutorials/carousels/ ) &rarr; [wai-tutorials](https://github.com/w3c/wai-tutorials)
 
 ## Test & Evaluate
-- [Evaluating Web Accessibility Overview](https://www.w3.org/WAI/test-evaluate/) — with 5 short videos
-- [Easy Checks - A First Review of Web Accessibility](https://www.w3.org/WAI/test-evaluate/preliminary/ ) &rarr; [](https://github.com/w3c/)
+- [Evaluating Web Accessibility Overview](https://www.w3.org/WAI/test-evaluate/) — with 5 short videos &rarr [wai-eval-overview](https://github.com/w3c/wai-eval-overview)
+- [Easy Checks - A First Review of Web Accessibility](https://www.w3.org/WAI/test-evaluate/preliminary/ ) &rarr; [wai-easy-checks](https://github.com/w3c/wai-easy-checks)
 - Evaluation Tools
-  - [Selecting Web Accessibility Evaluation Tools](https://www.w3.org/WAI/eval/selectingtools ) &rarr; [](https://github.com/w3c/)
-  - [Web Accessibility Evaluation Tools List](https://www.w3.org/WAI/ER/tools/ ) &rarr; [](https://github.com/w3c/)
+  - [Selecting Web Accessibility Evaluation Tools](https://www.w3.org/WAI/eval/selectingtools ) &rarr; [wai-selecting-eval-tools](https://github.com/w3c/wai-selecting-eval-tools)
+  - [Web Accessibility Evaluation Tools List](https://www.w3.org/WAI/ER/tools/ ) different format
 - Conformance Evaluation and Reports
-  - [WCAG-EM Overview: Website Accessibility Conformance Evaluation Methodology](https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/ ) &rarr; [](https://github.com/w3c/)
-  - [WCAG-EM Report Tool: Website Accessibility Evaluation Report Generator ](https://www.w3.org/WAI/eval/report-tool/)different format
-  - [Template for Accessibility Evaluation Reports](https://www.w3.org/WAI/test-evaluate/report-template/ ) &rarr; [](https://github.com/w3c/)
-  - [ATAG Report Tool](https://www.w3.org/WAI/eval/report-tool/)different format
+  - [WCAG-EM Overview: Website Accessibility Conformance Evaluation Methodology](https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/ ) &rarr; [wai-wcag-em-overview](https://github.com/w3c/wai-wcag-em-overview)
+  - [WCAG-EM Report Tool: Website Accessibility Evaluation Report Generator ](https://www.w3.org/WAI/eval/report-tool/) &rarr [wai-wcag-em-report-tool](https://github.com/w3c/wai-wcag-em-report-tool)
+  - [Template for Accessibility Evaluation Reports](https://www.w3.org/WAI/test-evaluate/report-template/ ) &rarr; [wai-eval-report-templates](https://github.com/w3c/wai-eval-report-templates)
+  - [ATAG Report Tool](https://www.w3.org/WAI/eval/report-tool/) &rarr [wai-wcag-em-report-tool](https://github.com/w3c/wai-wcag-em-report-tool)
 - For Developers of Test Tools and Methodologies
-  - [About WCAG 2 Test Rules](https://www.w3.org/standards-guidelines/act/rules/about/)different format, [All WCAG 2 Test Rules List](https://www.w3.org/standards-guidelines/act/rules/)different format
+  - [About WCAG 2 Test Rules](https://www.w3.org/standards-guidelines/act/rules/about/), [All WCAG 2 Test Rules List](https://www.w3.org/standards-guidelines/act/rules/) &rarr (Warning - 404)
 - People
-  - [Using Combined Expertise to Evaluate Web Accessibility](https://www.w3.org/WAI/test-evaluate/combined-expertise/ ) &rarr; [](https://github.com/w3c/)
-  - [Involving Users in Evaluating Web Accessibility](https://www.w3.org/WAI/test-evaluate/involving-users/ ) &rarr; [](https://github.com/w3c/)
+  - [Using Combined Expertise to Evaluate Web Accessibility](https://www.w3.org/WAI/test-evaluate/combined-expertise/ ) &rarr; [wai-combined-expertise](https://github.com/w3c/wai-combined-expertise)
+  - [Involving Users in Evaluating Web Accessibility](https://www.w3.org/WAI/test-evaluate/involving-users/ ) &rarr; [wai-InvolveUsersEval](https://github.com/w3c/wai-InvolveUsersEval)
 
 ## Teach & Advocate
-- [Teach and Advocate Overview](https://www.w3.org/WAI/teach-advocate/ ) &rarr; [](https://github.com/w3c/)
-- [How to Make Your Presentations Accessible to All](https://www.w3.org/WAI/teach-advocate/accessible-presentations/ ) &rarr; [](https://github.com/w3c/)
-- [Curricula on Web Accessibility: A Framework to Build Your Own Courses](https://www.w3.org/WAI/curricula/ ) &rarr; [](https://github.com/w3c/)
-- [Developing Web Accessibility Presentations and Training](https://www.w3.org/WAI/teach-advocate/accessibility-training/ ) &rarr; [](https://github.com/w3c/)
-  - [Accessibility Topics](https://www.w3.org/WAI/training/topics ) &rarr; [](https://github.com/w3c/)
-  - [Presentation Outlines](https://www.w3.org/WAI/training/presentation-outlines ) &rarr; [](https://github.com/w3c/)
-  - [Workshop Outline](https://www.w3.org/WAI/training/workshop-outlines ) &rarr; [](https://github.com/w3c/)
-- [Before and After Demonstration (BAD)](https://www.w3.org/WAI/demos/bad/ ) &rarr; [](https://github.com/w3c/)
-- [Contacting Organizations about Inaccessible Websites](https://www.w3.org/WAI/teach-advocate/contact-inaccessible-websites/ ) &rarr; [](https://github.com/w3c/)
-- [The Business Case for Digital Accessibility](https://www.w3.org/WAI/business-case/ ) &rarr; [](https://github.com/w3c/)
+- [Teach and Advocate Overview](https://www.w3.org/WAI/teach-advocate/ ) &rarr; 
+- [How to Make Your Presentations Accessible to All](https://www.w3.org/WAI/teach-advocate/accessible-presentations/ ) &rarr; 
+- [Curricula on Web Accessibility: A Framework to Build Your Own Courses](https://www.w3.org/WAI/curricula/ ) &rarr; 
+- [Developing Web Accessibility Presentations and Training](https://www.w3.org/WAI/teach-advocate/accessibility-training/ ) &rarr; 
+  - [Accessibility Topics](https://www.w3.org/WAI/training/topics ) &rarr; 
+  - [Presentation Outlines](https://www.w3.org/WAI/training/presentation-outlines ) &rarr; 
+  - [Workshop Outline](https://www.w3.org/WAI/training/workshop-outlines ) &rarr; 
+- [Before and After Demonstration (BAD)](https://www.w3.org/WAI/demos/bad/ ) &rarr; 
+- [Contacting Organizations about Inaccessible Websites](https://www.w3.org/WAI/teach-advocate/contact-inaccessible-websites/ ) &rarr; 
+- [The Business Case for Digital Accessibility](https://www.w3.org/WAI/business-case/ ) &rarr; 
 
 ## Standards/Guidelines
-- [W3C Accessibility Standards Overview](https://www.w3.org/WAI/standards-guidelines/ ) &rarr; [](https://github.com/w3c/)
-- [Web Content Accessibility Guidelines (WCAG) Overview](https://www.w3.org/WAI/standards-guidelines/wcag/ ) &rarr; [](https://github.com/w3c/)
+- [W3C Accessibility Standards Overview](https://www.w3.org/WAI/standards-guidelines/ ) &rarr; 
+- [Web Content Accessibility Guidelines (WCAG) Overview](https://www.w3.org/WAI/standards-guidelines/wcag/ ) &rarr; 
   - WCAG 2 technical documents
     - [How to Meet WCAG (Quick Reference) ](https://www.w3.org/WAI/WCAG20/quickref/)different format
     - [Web Content Accessibility Guidelines 2.1 ](https://www.w3.org/TR/WCAG21/)technical report
     - [Understanding WCAG 2.1 ](https://www.w3.org/WAI/WCAG21/Understanding/)technical report
     - [Techniques for WCAG 2.1](https://www.w3.org/TR/WCAG20-TECHS/)technical report
-    - [W3C WCAG Conformance Logos](https://www.w3.org/WAI/WCAG2-Conformance ) &rarr; [](https://github.com/w3c/)
-    - [WCAG Translations](https://www.w3.org/WAI/WCAG20/translations ) &rarr; [](https://github.com/w3c/)
+    - [W3C WCAG Conformance Logos](https://www.w3.org/WAI/WCAG2-Conformance ) &rarr; 
+    - [WCAG Translations](https://www.w3.org/WAI/WCAG20/translations ) &rarr; 
   - WCAG 2.0 educational documents
-    - [The WCAG Documents](https://www.w3.org/WAI/intro/wcag20.php ) &rarr; [](https://github.com/w3c/)
-    - [WCAG 2.1 at a Glance](https://www.w3.org/WAI/WCAG20/glance/ ) &rarr; [](https://github.com/w3c/)
-    - [WCAG FAQ](https://www.w3.org/WAI/WCAG20/wcag2faq ) &rarr; [](https://github.com/w3c/)
+    - [The WCAG Documents](https://www.w3.org/WAI/intro/wcag20.php ) &rarr; 
+    - [WCAG 2.1 at a Glance](https://www.w3.org/WAI/WCAG20/glance/ ) &rarr; 
+    - [WCAG FAQ](https://www.w3.org/WAI/WCAG20/wcag2faq ) &rarr; 
   - WCAG Submission forms
     - [Techniques for WCAG 2.0 submission form ](https://www.w3.org/WAI/GL/WCAG20/TECHS-SUBMIT/)different format
-  - [Instructions for Commenting on WCAG 2.0 Documents](https://www.w3.org/WAI/WCAG20/comments/ ) &rarr; [](https://github.com/w3c/)
+  - [Instructions for Commenting on WCAG 2.0 Documents](https://www.w3.org/WAI/WCAG20/comments/ ) &rarr; 
 - [Authoring Tool Accessibility Guidelines (ATAG) Overview](https://www.w3.org/WAI/standards-guidelines/atag/){#atag}
-  - [ATAG at a Glance](https://www.w3.org/WAI/intro/atag-glance ) &rarr; [](https://github.com/w3c/)
+  - [ATAG at a Glance](https://www.w3.org/WAI/intro/atag-glance ) &rarr; 
   - [Authoring Tool Accessibility Guidelines 2.0 ](https://www.w3.org/TR/ATAG20/)technical report
   - [Implementation Techniques for ATAG 2.0 ](https://www.w3.org/TR/ATAG20-TECHS/)technical report
 - [User Agent Accessibility Guidelines (UAAG) Overview](https://www.w3.org/WAI/standards-guidelines/uaag/){#uaag}
   - [User Agent Accessibility Guidelines 2.0 ](https://www.w3.org/TR/UAAG20/)technical report
   - [Requirements for UAAG 2.0 ](https://www.w3.org/TR/UAAG20-requirements/)technical report
-- [WAI-ARIA (Accessible Rich Internet Applications) Suite Overview](https://www.w3.org/WAI/standards-guidelines/aria/ ) &rarr; [](https://github.com/w3c/)
+- [WAI-ARIA (Accessible Rich Internet Applications) Suite Overview](https://www.w3.org/WAI/standards-guidelines/aria/ ) &rarr; 
   - [Accessible Rich Internet Applications (WAI-ARIA) ](https://www.w3.org/TR/wai-aria/)technical report
 - Evaluation Standards – ACT and EARL
-  - [Accessibility Conformance Testing (ACT) Overview](https://www.w3.org/WAI/standards-guidelines/act/ ) &rarr; [](https://github.com/w3c/)
-  - [Evaluation and Report Language (EARL) Overview](https://www.w3.org/WAI/standards-guidelines/earl/ ) &rarr; [](https://github.com/w3c/)
-- [Personalization Overview](https://www.w3.org/WAI/personalization ) &rarr; [](https://github.com/w3c/)
-- [Pronunciation Overview](https://www.w3.org/WAI/pronunciation ) &rarr; [](https://github.com/w3c/)
-- [Why Standards Harmonization is Essential to Web Accessibility](https://www.w3.org/WAI/Policy/harmon ) &rarr; [](https://github.com/w3c/)
-- [How WAI Develops Accessibility Guidelines through the W3C Process: Milestones and Opportunities to Contribute](https://www.w3.org/WAI/standards-guidelines/w3c-process/ ) &rarr; [](https://github.com/w3c/)
-- [Referencing and Linking to WAI Standards and Technical Documents](https://www.w3.org/WAI/standards-guidelines/linking/ ) &rarr; [](https://github.com/w3c/)
-- [Cognitive Accessibility at W3C](https://www.w3.org/WAI/cognitive/ ) &rarr; [](https://github.com/w3c/)
+  - [Accessibility Conformance Testing (ACT) Overview](https://www.w3.org/WAI/standards-guidelines/act/ ) &rarr; 
+  - [Evaluation and Report Language (EARL) Overview](https://www.w3.org/WAI/standards-guidelines/earl/ ) &rarr; 
+- [Personalization Overview](https://www.w3.org/WAI/personalization ) &rarr; 
+- [Pronunciation Overview](https://www.w3.org/WAI/pronunciation ) &rarr; 
+- [Why Standards Harmonization is Essential to Web Accessibility](https://www.w3.org/WAI/Policy/harmon ) &rarr; 
+- [How WAI Develops Accessibility Guidelines through the W3C Process: Milestones and Opportunities to Contribute](https://www.w3.org/WAI/standards-guidelines/w3c-process/ ) &rarr; 
+- [Referencing and Linking to WAI Standards and Technical Documents](https://www.w3.org/WAI/standards-guidelines/linking/ ) &rarr; 
+- [Cognitive Accessibility at W3C](https://www.w3.org/WAI/cognitive/ ) &rarr; 
   - [Cognitive Accessibility Guidance](https://www.w3.org/WCAG2/supplemental/#cognitiveaccessibilityguidance)different format, [About Supplemental Guidance](https://www.w3.org/WCAG2/supplemental/about/)different format
 - [Mobile Accessibility at W3C](https://www.w3.org/WAI/standards-guidelines/mobile/)
