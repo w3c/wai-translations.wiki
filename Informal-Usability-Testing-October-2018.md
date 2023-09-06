@@ -1,4 +1,4 @@
-**NOTE: This is being updated based on input from 19 October. Below is not accurate now...**
+**outdated archived page**
 
 ## ~~Two ideas for informal usability testing~~
 
