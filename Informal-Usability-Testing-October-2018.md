@@ -1,4 +1,5 @@
-**outdated archived page**
+> [!IMPORTANT]
+> This archived page is outdated
 
 ## ~~Two ideas for informal usability testing~~
 
